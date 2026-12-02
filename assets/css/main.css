@@ -8254,7 +8254,6 @@ body.tw-magic-cursor #magic-cursor {
     -4px -4px 0 0 rgba(255, 255, 255, 0.25);
   background: #f5f5f5;
   padding: 35px 38px 35px 35px;
-  margin-block-end: 160px;
 }
 @media screen and (max-width: 1699px) {
   .banner-three-left {
@@ -8289,7 +8288,6 @@ body.tw-magic-cursor #magic-cursor {
     -4px -4px 0 0 rgba(255, 255, 255, 0.25);
   background: #f5f5f5;
   padding: 35px;
-  margin-block-end: 160px;
 }
 @media screen and (max-width: 1699px) {
   .banner-three-right {
@@ -8324,11 +8322,6 @@ body.tw-magic-cursor #magic-cursor {
 .banner-three-counter-item:nth-child(2) {
   margin-block-start: -20px;
 }
-@media screen and (max-width: 1199px) {
-  .banner-three-center {
-    margin: auto;
-  }
-}
 .banner-three-center-title {
   -webkit-text-stroke-width: 1px;
   color: hsl(var(--white));
@@ -8358,11 +8351,6 @@ body.tw-magic-cursor #magic-cursor {
   inset-block-end: 13%;
 }
 @media screen and (max-width: 1199px) {
-  .banner-three-line-shape {
-    inset-block-end: 30%;
-  }
-}
-@media screen and (max-width: 767px) {
   .banner-three-line-shape {
     display: none;
   }
@@ -8429,7 +8417,7 @@ body.tw-magic-cursor #magic-cursor {
 .banner-three-man {
   width: min(50%, 640px);
   margin-inline: auto;
-  margin-block-end: 1.5rem;
+  margin-block-end: clamp(1.75rem, 2vw, 2.5rem);
 }
 .banner-three-man img {
   display: block;
@@ -8448,7 +8436,10 @@ body.tw-magic-cursor #magic-cursor {
     grid-area: 2 / 1;
   }
   .banner-three-man {
-    margin-block-end: 5rem;
+    align-self: end;
+  }
+  .banner-three-wrap {
+    padding-block-end: clamp(1.75rem, 2vw, 2.5rem);
   }
 }
 
@@ -8572,21 +8563,27 @@ body.tw-magic-cursor #magic-cursor {
   height: 820px;
 }
 .about-three-wrap-shape {
-  position: absolute;
-  inset-block-start: -172px;
-  width: 100%;
-  inset-inline-start: 0;
+  gap: 1.25rem;
 }
-@media screen and (max-width: 991px) {
+#about .about-three-wrap-shape .banner-three-counter-item {
+  margin-block-start: 0;
+}
+@media screen and (min-width: 992px) {
+  #about {
+    padding-block-start: 3rem;
+  }
+  .about-three-top {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+  }
   .about-three-wrap-shape {
-    position: static;
-    margin-block-start: 40px;
+    grid-area: 1 / 1;
+    margin-block: 0 2.5rem;
   }
 }
 @media screen and (max-width: 575px) {
   .about-three-wrap-shape {
     flex-wrap: wrap;
-    gap: 20px;
   }
 }
 @media screen and (max-width: 1199px) {
