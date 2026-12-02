@@ -9612,6 +9612,32 @@ body.tw-magic-cursor #magic-cursor {
   border-bottom: 1px solid rgba(255, 255, 255, 0.1);
 }
 
+@media (hover: hover) {
+  #experience .feature-three-single {
+    position: relative;
+    padding-inline: clamp(0.75rem, 2vw, 1.5rem);
+  }
+  #experience .feature-three-single::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border: 2px solid transparent;
+    border-radius: 0.75rem;
+    pointer-events: none;
+    transition: border-color 0.25s ease;
+  }
+  #experience .feature-three-single h3 {
+    transition: color 0.25s ease;
+  }
+  #experience .feature-three-single:hover::before {
+    border-color: var(--main-two-600);
+  }
+  #experience .feature-three-single:hover .feature-three-text,
+  #experience .feature-three-single:hover h3 {
+    color: var(--main-two-600) !important;
+  }
+}
+
 .team-area {
   background: #f4f2ee;
 }
