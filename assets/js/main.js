@@ -88,24 +88,60 @@
   }
 
   ////////////////////////////////////////////////////
-  // 04. offcanvas Menu JS
-  $(".tw-offcanvas-open-btn").on("click", function () {
-    $(".tw-offcanvas-2-area").addClass("opened");
+  // 04. Offcanvas menu
+  const offcanvasMenu = $(".tw-offcanvas-2-area");
+  let offcanvasOpener;
+  let offcanvasAnimation;
 
-    setTimeout(() => {
+  function closeOffcanvas(restoreFocus = true) {
+    if (!offcanvasMenu.hasClass("opened")) return;
+
+    clearTimeout(offcanvasAnimation);
+    offcanvasAnimation = setTimeout(() => {
+      $(".tw-text-hover-effect-word").removeClass("animated-text");
+    }, 1200);
+
+    offcanvasMenu.removeClass("opened").attr("inert", "");
+    $(".body-overlay").removeClass("opened");
+    offcanvasOpener.setAttribute("aria-expanded", "false");
+    if (restoreFocus) offcanvasOpener.focus({ preventScroll: true });
+  }
+
+  $(".tw-offcanvas-open-btn").on("click", function () {
+    offcanvasOpener = this;
+    offcanvasOpener.setAttribute("aria-expanded", "true");
+    offcanvasMenu.removeAttr("inert").addClass("opened");
+    offcanvasMenu[0].focus({ preventScroll: true });
+
+    clearTimeout(offcanvasAnimation);
+    offcanvasAnimation = setTimeout(() => {
       $(".tw-text-hover-effect-word").addClass("animated-text");
     }, 900);
   });
 
-  ////////////////////////////////////////////////////
-  // 05. offcanvas two Menu JS
   $(".tw-offcanvas-2-close-btn").on("click", function () {
-    setTimeout(() => {
-      $(".tw-text-hover-effect-word").removeClass("animated-text");
-    }, 1200);
+    closeOffcanvas();
+  });
 
-    $(".tw-offcanvas-2-area").removeClass("opened");
-    $(".body-overlay").removeClass("opened");
+  offcanvasMenu.on("keydown", function (event) {
+    if (event.key === "Escape") {
+      event.preventDefault();
+      closeOffcanvas();
+    }
+    if (event.key === "Tab") {
+      const controls = offcanvasMenu.find("a[href]:visible, button:enabled:visible").filter(function () {
+        return getComputedStyle(this).visibility === "visible";
+      });
+      const first = controls[0];
+      const last = controls[controls.length - 1];
+      const onMenu = document.activeElement === this;
+      const leavingStart = event.shiftKey && document.activeElement === first;
+      const leavingEnd = !event.shiftKey && document.activeElement === last;
+      if (onMenu || leavingStart || leavingEnd) {
+        event.preventDefault();
+        (event.shiftKey ? last : first)?.focus();
+      }
+    }
   });
 
   ////////////////////////////////////////////////////
@@ -279,8 +315,10 @@
         var target = $(href);
         if (target.length) {
           e.preventDefault();
-          $(".tw-offcanvas-2-area").removeClass("opened");
-          $(".body-overlay").removeClass("opened");
+          if (offcanvasMenu.hasClass("opened")) {
+            closeOffcanvas(false);
+            target.attr("tabindex", "-1")[0].focus({ preventScroll: true });
+          }
           $("html, body").stop().animate(
             {
               scrollTop: target.offset().top - 90,

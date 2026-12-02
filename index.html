@@ -2,21 +2,21 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hitesh Sonawane | Software Developer Portfolio</title>
     <meta
       name="description"
-      content="Devender - Full-Stack Web Developer & UI/UX-focused Product Builder. Designing and developing premium websites, SaaS platforms, AI-powered applications, dashboards, and modern digital experiences."
+      content="Explore Hitesh Sonawane's full-stack projects, internship experience, and CVs. Hitesh studies AI and Data Science and works with Java and generative AI."
     />
+    <meta name="author" content="Hitesh Sonawane" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Hitesh Sonawane" />
+    <meta property="og:title" content="Hitesh Sonawane | Software Developer Portfolio" />
     <meta
-      name="keywords"
-      content="Devender, Devender Gopagoni, Full-Stack Developer, UI/UX Product Builder, React.js, Next.js, TypeScript, Node.js, AI Applications, SaaS, Portfolio"
+      property="og:description"
+      content="Full-stack projects, internship experience, and CVs from Hitesh Sonawane, an AI and Data Science engineering student."
     />
-    <meta name="robots" content="INDEX,FOLLOW" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- Title -->
-    <title>Devender - Full-Stack Web Developer & UI/UX Product Builder</title>
-    <!-- Favicon -->
-    <link rel="icon" href="assets/images/logo/favicon.png" type="image/png" />
+    <link rel="icon" type="image/svg+xml" href="assets/images/personal/favicon.svg" />
     <!-- Bootstrap -->
     <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
     <!-- Swiper Bundle -->
@@ -27,7 +27,7 @@
     <link rel="stylesheet" href="assets/css/aos.css" />
     <!-- Main css -->
     <link rel="stylesheet" href="assets/css/main.css" />
-    
+
     <!-- Responsive Custom Tweaks -->
     <style>
       html, body {
@@ -38,12 +38,16 @@
         max-width: 100%;
         height: auto;
       }
+      a:focus-visible, button:focus-visible {
+        outline: 2px solid var(--main-two-600);
+        outline-offset: 3px;
+      }
       /* Hero banner responsiveness */
       @media (max-width: 991px) {
         .banner-three-thumb {
           margin-top: 2rem;
           margin-bottom: 2rem;
-          text-center: center;
+          text-align: center;
         }
         .banner-three-thumb img {
           max-height: 450px;
@@ -82,14 +86,12 @@
       </svg>
       <div class="preloader-heading">
         <div class="load-text">
-          <span>D</span>
+          <span>H</span>
+          <span>I</span>
+          <span>T</span>
           <span>E</span>
-          <span>V</span>
-          <span>E</span>
-          <span>N</span>
-          <span>D</span>
-          <span>E</span>
-          <span>R</span>
+          <span>S</span>
+          <span>H</span>
         </div>
       </div>
     </div>
@@ -115,12 +117,13 @@
 
     <!-- ==================== Scroll to Top End Here ==================== -->
     <div class="back-to-top-wrapper">
-      <button id="back_to_top" type="button" class="back-to-top-btn">
+      <button id="back_to_top" type="button" class="back-to-top-btn" aria-label="Back to top">
         <svg
           width="12"
           height="7"
           viewBox="0 0 12 7"
           fill="none"
+          aria-hidden="true"
           xmlns="http://www.w3.org/2000/svg"
         >
           <path
@@ -136,7 +139,7 @@
     <!-- ==================== Scroll to Top End Here ==================== -->
 
     <!-- ==================== Offcanvus Mobile Menu Start Here ==================== -->
-    <div class="tw-offcanvas-2-area p-relative">
+    <div id="portfolio-menu" class="tw-offcanvas-2-area p-relative" role="dialog" aria-modal="true" aria-label="Portfolio navigation" tabindex="-1" inert>
       <div class="tw-offcanvas-2-bg is-left left-box"></div>
       <div class="tw-offcanvas-2-bg is-right right-box d-none d-md-block"></div>
       <div class="tw-offcanvas-2-wrapper">
@@ -146,11 +149,11 @@
           >
             <div class="twoffcanvas__logo">
               <a class="logo-1" href="index.html">
-                <h3 class="text-white fw-bold tw-mb-0">DEVENDER</h3>
+                <h3 class="text-white fw-bold tw-mb-0">HITESH</h3>
               </a>
             </div>
             <div class="tw-offcanvas-2-close d-md-none text-end">
-              <button class="tw-offcanvas-2-close-btn tw-offcanvas-2-close-btn">
+              <button class="tw-offcanvas-2-close-btn" type="button" aria-label="Close navigation menu">
                 <span class="text">
                   <span class="text-white">close</span>
                 </span>
@@ -185,9 +188,11 @@
             <nav>
               <ul class="d-flex flex-column tw-gap-5 list-unstyled tw-mb-0">
                 <li><a href="#about" class="text-white text-uppercase fw-bold hover-text-main-two-600 tw-transition-3" style="color: #ffffff !important; font-size: 1.8rem; font-weight: 700; text-decoration: none; display: inline-block; white-space: nowrap;">About</a></li>
-                <li><a href="#expertise" class="text-white text-uppercase fw-bold hover-text-main-two-600 tw-transition-3" style="color: #ffffff !important; font-size: 1.8rem; font-weight: 700; text-decoration: none; display: inline-block; white-space: nowrap;">Core Expertise</a></li>
+                <li><a href="#expertise" class="text-white text-uppercase fw-bold hover-text-main-two-600 tw-transition-3" style="color: #ffffff !important; font-size: 1.8rem; font-weight: 700; text-decoration: none; display: inline-block; white-space: nowrap;">Skills</a></li>
                 <li><a href="#projects" class="text-white text-uppercase fw-bold hover-text-main-two-600 tw-transition-3" style="color: #ffffff !important; font-size: 1.8rem; font-weight: 700; text-decoration: none; display: inline-block; white-space: nowrap;">Projects</a></li>
-                <li><a href="#what-i-build" class="text-white text-uppercase fw-bold hover-text-main-two-600 tw-transition-3" style="color: #ffffff !important; font-size: 1.8rem; font-weight: 700; text-decoration: none; display: inline-block; white-space: nowrap;">What I Build</a></li>
+                <li><a href="#experience" class="text-white text-uppercase fw-bold hover-text-main-two-600 tw-transition-3" style="color: #ffffff !important; font-size: 1.8rem; font-weight: 700; text-decoration: none; display: inline-block; white-space: nowrap;">Experience</a></li>
+                <li><a href="#education" class="text-white text-uppercase fw-bold hover-text-main-two-600 tw-transition-3" style="color: #ffffff !important; font-size: 1.8rem; font-weight: 700; text-decoration: none; display: inline-block; white-space: nowrap;">Education</a></li>
+                <li><a href="#resume" class="text-white text-uppercase fw-bold hover-text-main-two-600 tw-transition-3" style="color: #ffffff !important; font-size: 1.8rem; font-weight: 700; text-decoration: none; display: inline-block; white-space: nowrap;">Resume</a></li>
                 <li><a href="#contact" class="text-white text-uppercase fw-bold hover-text-main-two-600 tw-transition-3" style="color: #ffffff !important; font-size: 1.8rem; font-weight: 700; text-decoration: none; display: inline-block; white-space: nowrap;">Connect</a></li>
               </ul>
             </nav>
@@ -197,7 +202,7 @@
           class="tw-offcanvas-2-right right-box d-none d-md-block p-relative"
         >
           <div class="tw-offcanvas-2-close text-end">
-            <button class="tw-offcanvas-2-close-btn">
+            <button class="tw-offcanvas-2-close-btn" type="button" aria-label="Close navigation menu">
               <span class="text">
                 <span>close</span>
               </span>
@@ -234,30 +239,40 @@
           >
             <div class="twoffcanvas__contact-info">
               <div class="twoffcanvas__contact-title">
-                <h5 class="text-white tw-mb-1">Devender</h5>
-                <p class="text-neutral-400 tw-text-sm tw-mb-4">Full-Stack Web Developer & UI/UX Product Builder</p>
+                <h5 class="text-white tw-mb-1">Hitesh Sonawane</h5>
+                <p class="text-neutral-400 tw-text-sm tw-mb-4">Aspiring Software Developer &amp; Full Stack Developer</p>
               </div>
               <div class="twoffcanvas__social-info tw-mt-4">
                 <h6 class="text-white tw-mb-3">Connect Across Platforms</h6>
                 <ul class="d-flex flex-wrap tw-gap-3 list-unstyled">
                   <li>
-                    <a class="tw-text-sm text-white border border-neutral-700 tw-px-3 tw-py-2 tw-rounded-md d-inline-flex align-items-center tw-gap-2 hover-bg-main-two-600 hover-text-white tw-transition-3" href="https://github.com/devendharoff" target="_blank">
+                    <a class="tw-text-sm text-white border border-neutral-700 tw-px-3 tw-py-2 tw-rounded-md d-inline-flex align-items-center tw-gap-2 hover-bg-main-two-600 hover-text-white tw-transition-3" href="https://github.com/hiteshsonawane28" target="_blank">
                       <i class="ph ph-github-logo"></i> GitHub
                     </a>
                   </li>
                   <li>
-                    <a class="tw-text-sm text-white border border-neutral-700 tw-px-3 tw-py-2 tw-rounded-md d-inline-flex align-items-center tw-gap-2 hover-bg-main-two-600 hover-text-white tw-transition-3" href="https://www.linkedin.com/in/devender-goud-033875338/" target="_blank">
+                    <a class="tw-text-sm text-white border border-neutral-700 tw-px-3 tw-py-2 tw-rounded-md d-inline-flex align-items-center tw-gap-2 hover-bg-main-two-600 hover-text-white tw-transition-3" href="https://www.linkedin.com/in/hitesh-sonawane-44a86a2a6/" target="_blank">
                       <i class="ph ph-linkedin-logo"></i> LinkedIn
                     </a>
                   </li>
                   <li>
-                    <a class="tw-text-sm text-white border border-neutral-700 tw-px-3 tw-py-2 tw-rounded-md d-inline-flex align-items-center tw-gap-2 hover-bg-main-two-600 hover-text-white tw-transition-3" href="https://www.instagram.com/devendharoff/?hl=en" target="_blank">
-                      <i class="ph ph-instagram-logo"></i> Instagram
+                    <a class="tw-text-sm text-white border border-neutral-700 tw-px-3 tw-py-2 tw-rounded-md d-inline-flex align-items-center tw-gap-2 hover-bg-main-two-600 hover-text-white tw-transition-3" href="https://medium.com/@hiteshsonawane988" target="_blank" rel="noopener">
+                      <i class="ph ph-medium-logo" aria-hidden="true"></i> Medium
                     </a>
                   </li>
                   <li>
-                    <a class="tw-text-sm text-white border border-neutral-700 tw-px-3 tw-py-2 tw-rounded-md d-inline-flex align-items-center tw-gap-2 hover-bg-main-two-600 hover-text-white tw-transition-3" href="https://www.instagram.com/connects.ai" target="_blank">
-                      <i class="ph ph-sparkle"></i> Connects AI
+                    <a class="tw-text-sm text-white border border-neutral-700 tw-px-3 tw-py-2 tw-rounded-md d-inline-flex align-items-center tw-gap-2 hover-bg-main-two-600 hover-text-white tw-transition-3" href="https://www.instagram.com/hit.eshh._?avpt=ZjM3bGphc2thNDF5" target="_blank" rel="noopener">
+                      <i class="ph ph-instagram-logo" aria-hidden="true"></i> Instagram
+                    </a>
+                  </li>
+                  <li>
+                    <a class="tw-text-sm text-white border border-neutral-700 tw-px-3 tw-py-2 tw-rounded-md d-inline-flex align-items-center tw-gap-2 hover-bg-main-two-600 hover-text-white tw-transition-3" href="mailto:hiteshsonawane988@gmail.com">
+                      <i class="ph ph-envelope"></i> Email
+                    </a>
+                  </li>
+                  <li>
+                    <a class="tw-text-sm text-white border border-neutral-700 tw-px-3 tw-py-2 tw-rounded-md d-inline-flex align-items-center tw-gap-2 hover-bg-main-two-600 hover-text-white tw-transition-3" href="assets/resume/Hitesh-Sonawane-Technical-CV.pdf" target="_blank" rel="noopener">
+                      <i class="ph ph-file-pdf"></i> View CV
                     </a>
                   </li>
                 </ul>
@@ -280,7 +295,7 @@
           <!-- Logo Start -->
           <div class="header-three-logo tw-rounded-md">
             <a href="index.html" class="link text-decoration-none">
-              <h2 class="text-heading fw-bold tw-mb-0 tracking-wider">DEVENDER</h2>
+              <h2 class="text-heading fw-bold tw-mb-0 tracking-wider">HITESH</h2>
             </a>
           </div>
           <!-- Logo End  -->
@@ -289,11 +304,13 @@
           <div class="header-menu d-none d-lg-block">
             <div class="main-menu">
               <nav class="tw-main-menu-content">
-                <ul class="d-flex tw-gap-8 list-unstyled tw-mb-0 align-items-center">
+                <ul class="d-flex tw-gap-4 list-unstyled tw-mb-0 align-items-center">
                   <li><a href="#about" class="text-black fw-bold text-decoration-none tw-text-lg hover-text-main-two-600" style="color: #111111 !important; font-size: 1.1rem; font-weight: 700;">About</a></li>
-                  <li><a href="#expertise" class="text-black fw-bold text-decoration-none tw-text-lg hover-text-main-two-600" style="color: #111111 !important; font-size: 1.1rem; font-weight: 700;">Expertise</a></li>
+                  <li><a href="#expertise" class="text-black fw-bold text-decoration-none tw-text-lg hover-text-main-two-600" style="color: #111111 !important; font-size: 1.1rem; font-weight: 700;">Skills</a></li>
                   <li><a href="#projects" class="text-black fw-bold text-decoration-none tw-text-lg hover-text-main-two-600" style="color: #111111 !important; font-size: 1.1rem; font-weight: 700;">Projects</a></li>
-                  <li><a href="#what-i-build" class="text-black fw-bold text-decoration-none tw-text-lg hover-text-main-two-600" style="color: #111111 !important; font-size: 1.1rem; font-weight: 700;">What I Build</a></li>
+                  <li><a href="#experience" class="text-black fw-bold text-decoration-none tw-text-lg hover-text-main-two-600" style="color: #111111 !important; font-size: 1.1rem; font-weight: 700;">Experience</a></li>
+                  <li><a href="#education" class="text-black fw-bold text-decoration-none tw-text-lg hover-text-main-two-600" style="color: #111111 !important; font-size: 1.1rem; font-weight: 700;">Education</a></li>
+                  <li><a href="#resume" class="text-black fw-bold text-decoration-none tw-text-lg hover-text-main-two-600" style="color: #111111 !important; font-size: 1.1rem; font-weight: 700;">Resume</a></li>
                   <li><a href="#contact" class="text-black fw-bold text-decoration-none tw-text-lg hover-text-main-two-600" style="color: #111111 !important; font-size: 1.1rem; font-weight: 700;">Contact</a></li>
                 </ul>
               </nav>
@@ -307,12 +324,16 @@
             <div class="header-three-menu">
               <button
                 class="tw-offcanvas-open-btn tw-w-13 tw-h-13 lh-1 d-inline-flex justify-content-center align-items-center tw-transition-3 tw-rounded-md"
+                type="button"
+                aria-label="Open navigation menu"
+                aria-controls="portfolio-menu"
+                aria-expanded="false"
               >
                 <span
                   ><img
                     class="tw-transition-3"
                     src="assets/images/icons/header-three-toggle.svg"
-                    alt="toggle"
+                    alt=""
                 /></span>
               </button>
             </div>
@@ -339,7 +360,7 @@
     <div id="smooth-wrapper">
       <div id="smooth-content">
         <!-- Banner / Hero Section -->
-        <section class="banner-three-area">
+        <section id="top" class="banner-three-area">
           <div class="container tw-container-1800-px">
             <div class="row">
               <div class="col-xl-12">
@@ -348,12 +369,15 @@
                     class="banner-three-man position-absolute start-50 translate-middle-x"
                   >
                     <img
-                      src="assets/images/shapes/banner-three-man.png"
-                      alt="Devender"
+                      src="assets/images/personal/hero.png"
+                      alt="Portrait of Hitesh Sonawane"
+                      width="768"
+                      height="1024"
+                      fetchpriority="high"
                     />
                   </div>
                   <h1 class="banner-three-title text-black tw-mb-30 text-uppercase">
-                    DEVENDER
+                    HITESH
                   </h1>
                   <div
                     class="banner-three-wrap d-flex justify-content-between align-items-end position-relative z-1"
@@ -365,8 +389,8 @@
                       data-aos-delay="200"
                     >
                       <h2 class="banner-three-left-title tw-text-3xl tw-mb-6">
-                        Hi, I'm Devender <br />
-                        <span class="text-main-two-600">Full-Stack Web Developer</span> & UI/UX Product Builder
+                        Hi, I'm Hitesh Sonawane <br />
+                        <span class="text-main-two-600">Aspiring Software Developer</span> &amp; Full Stack Developer
                       </h2>
                       <div class="banner-three-list">
                         <ul>
@@ -376,9 +400,9 @@
                             <span
                               ><img
                                 src="assets/images/icons/banner-three-pluse.svg"
-                                alt="plus"
+                                alt=""
                             /></span>
-                            React.js & Next.js Ecosystem
+                            React.js &amp; Tailwind CSS
                           </li>
                           <li
                             class="tw-text-lg fw-medium d-inline-flex align-items-center tw-gap-2 tw-mb-4"
@@ -386,9 +410,9 @@
                             <span
                               ><img
                                 src="assets/images/icons/banner-three-pluse.svg"
-                                alt="plus"
+                                alt=""
                             /></span>
-                            Node.js, Express & Supabase
+                            Node.js, Express &amp; MongoDB
                           </li>
                           <li
                             class="tw-text-lg fw-medium d-inline-flex align-items-center tw-gap-2 tw-mb-4"
@@ -396,9 +420,9 @@
                             <span
                               ><img
                                 src="assets/images/icons/banner-three-pluse.svg"
-                                alt="plus"
+                                alt=""
                             /></span>
-                            AI Agents & Automation Systems
+                            Generative AI &amp; Chatbots
                           </li>
                           <li
                             class="tw-text-lg fw-medium d-inline-flex align-items-center tw-gap-2 tw-mb-4"
@@ -406,9 +430,9 @@
                             <span
                               ><img
                                 src="assets/images/icons/banner-three-pluse.svg"
-                                alt="plus"
+                                alt=""
                             /></span>
-                            UI/UX & Product Design
+                            DSA with Java
                           </li>
                           <li
                             class="tw-text-lg fw-medium d-inline-flex align-items-center tw-gap-2 tw-mb-4"
@@ -416,9 +440,9 @@
                             <span
                               ><img
                                 src="assets/images/icons/banner-three-pluse.svg"
-                                alt="plus"
+                                alt=""
                             /></span>
-                            SaaS Platforms & Dashboards
+                            Python, Docker &amp; CI/CD
                           </li>
                         </ul>
                       </div>
@@ -430,7 +454,7 @@
                       data-aos-delay="200"
                     >
                       <h3 class="banner-three-center-title tw-text-120">
-                        Designing and developing premium websites, SaaS platforms & AI applications.
+                        Building web applications and exploring AI-powered solutions.
                       </h3>
                       <div class="banner-three-button">
                         <a
@@ -459,14 +483,14 @@
                           <span
                             class="purecounter font-heading"
                             data-purecounter-duration="2"
-                            data-purecounter-end="6"
+                            data-purecounter-end="4"
                           ></span
-                          >+
+                          >
                         </h4>
                         <p
                           class="banner-three-counter-paragraph tw-text-lg fw-medium text-heading"
                         >
-                          Live Production Projects
+                          Featured Projects
                         </p>
                       </div>
                       <div
@@ -478,14 +502,14 @@
                           <span
                             class="purecounter font-heading"
                             data-purecounter-duration="2"
-                            data-purecounter-end="100"
+                            data-purecounter-end="2"
                           ></span
-                          >%
+                          >
                         </h4>
                         <p
                           class="banner-three-counter-paragraph tw-text-lg fw-medium text-white"
                         >
-                          Client Satisfaction & Scalability
+                          Internship Experiences
                         </p>
                       </div>
                       <div
@@ -499,7 +523,7 @@
                         <p
                           class="banner-three-counter-paragraph tw-text-lg fw-medium text-heading"
                         >
-                          Frontend, Backend & AI Automation
+                          AI &amp; Data Science Student
                         </p>
                       </div>
                     </div>
@@ -508,7 +532,7 @@
                     >
                       <img
                         src="assets/images/shapes/banner-three-shape.png"
-                        alt="shape"
+                        alt=""
                       />
                       <div class="banner-three-carcel-shape">
                         <div><span></span></div>
@@ -531,7 +555,7 @@
                     <h2
                       class="about-three-title text-heading tw-text-15 tw-itm-title tw-itm-anim"
                     >
-                      I specialize in designing and developing premium websites, SaaS platforms, AI-powered applications, dashboards, and modern digital experiences.
+                      I enjoy building web applications, solving problems with Java, and exploring Generative AI.
                     </h2>
                   </div>
                 </div>
@@ -547,8 +571,11 @@
                     <img
                       class="tw-anim-img w-100 tw-rounded-lg"
                       data-animate="true"
-                      src="assets/images/thumbs/devender-about.jpg"
-                      alt="Devender About"
+                      src="assets/images/personal/about.jpg"
+                      alt="Portrait of Hitesh Sonawane in a navy shirt"
+                      width="819"
+                      height="1024"
+                      decoding="async"
                       style="object-fit: cover; max-height: 650px;"
                     />
                   </div>
@@ -562,13 +589,13 @@
                   >
                     <div>
                       <p class="tw-text-xl tw-mb-8">
-                        Hi, I'm <strong>Devender</strong>, a Full-Stack Web Developer and UI/UX-focused Product Builder.
+                        Hi, I'm <strong>Hitesh Sonawane</strong>, an aspiring software developer and B.Tech Artificial Intelligence &amp; Data Science student at Sandip Institute of Technology and Research Centre (2023–2027).
                       </p>
                       <p class="tw-text-xl tw-mb-8">
-                        My approach combines clean design, scalable architecture, and high performance to create products that not only look great but also solve real business problems.
+                        Through internships and projects, I have gained practical experience in full-stack web development, REST APIs, Python scripting, Docker and CI/CD workflows.
                       </p>
                       <p class="tw-text-xl tw-mb-10">
-                        I work with startups, founders, agencies, and businesses to transform ideas into production-ready applications.
+                        I am developing my skills in Data Structures and Algorithms with Java and Generative AI. I enjoy learning new technologies and collaborating on meaningful software projects.
                       </p>
                     </div>
                     <div class="about-three-counter d-inline-block">
@@ -576,7 +603,7 @@
                         <a
                           class="tw-btn-circle tw-hover-btn-item tw-hover-btn lh-1 d-inline-flex justify-content-center align-items-center rounded-circle position-relative overflow-hidden border border-1 border-neutral-200"
                           style="width: 110px !important; height: 110px !important;"
-                          href="#contact"
+                          href="#projects"
                         >
                           <span
                             class="d-flex flex-column justify-content-center text-center p-1"
@@ -584,12 +611,12 @@
                             <span
                               class="text-heading fw-bold text-uppercase"
                               style="font-size: 0.75rem; line-height: 1.1; font-weight: 700; display: block;"
-                              >Build Your</span
+                              >Explore My</span
                             >
                             <span
                               class="text-main-two-600 fw-bold text-uppercase"
                               style="font-size: 0.75rem; line-height: 1.1; font-weight: 700; display: block;"
-                              >Product <i class="ph ph-arrow-up-right"></i></span
+                              >Work <i class="ph ph-arrow-up-right"></i></span
                             >
                           </span>
                           <i class="tw-btn-circle-dot bg-main-two-600"></i>
@@ -616,7 +643,7 @@
                   <p
                     class="banner-three-counter-paragraph tw-text-lg fw-medium text-heading"
                   >
-                    React, Next.js, Node.js, Supabase, Postgres
+                    React, Node.js, Express.js, MongoDB, SQL
                   </p>
                 </div>
                 <div
@@ -633,7 +660,7 @@
                   <p
                     class="banner-three-counter-paragraph tw-text-lg fw-medium text-heading"
                   >
-                    OpenAI, Chatbots, Agents, Workflows & CRMs
+                    Generative AI, OpenAI API, Chatbots, Python
                   </p>
                 </div>
               </div>
@@ -643,7 +670,7 @@
             <img
               class="about-three-shape position-absolute start-0 w-100"
               src="assets/images/shapes/about-three-shape.png"
-              alt="shape"
+              alt=""
             />
           </div>
         </section>
@@ -657,7 +684,7 @@
               <h2
                 class="marquee-two-title marquee-three-title text-uppercase text-white"
               >
-                CORE EXPERTISE <span class="text-white">-</span>
+                TECHNICAL SKILLS <span class="text-white">-</span>
               </h2>
             </div>
             <div>
@@ -671,37 +698,37 @@
               <h2
                 class="marquee-two-title marquee-three-title text-uppercase text-white"
               >
-                AI & AUTOMATION <span class="text-white">-</span>
+                GENERATIVE AI <span class="text-white">-</span>
               </h2>
             </div>
             <div>
               <h2
                 class="marquee-two-title marquee-three-title text-uppercase text-stroke"
               >
-                UI/UX PRODUCT DESIGN <span class="text-white">-</span>
+                DSA WITH JAVA <span class="text-white">-</span>
               </h2>
             </div>
             <div>
               <h2
                 class="marquee-two-title marquee-three-title text-uppercase text-white"
               >
-                SAAS PLATFORMS <span class="text-white">-</span>
+                DEVOPS &amp; CLOUD <span class="text-white">-</span>
               </h2>
             </div>
           </div>
         </div>
         <!-- ======================== Marquee section end =========================== -->
 
-        <!-- Core Expertise Section -->
+        <!-- Technical Skills Section -->
         <section id="expertise" class="service-three-area bg-black pt-120 tw-pb-15">
           <div class="container tw-container-1800-px">
             <div class="row">
               <div class="col-12">
                 <div class="tw-mb-15">
-                  <h2 class="text-white tw-text-15 text-center font-heading">Core Expertise</h2>
+                  <h2 class="text-white tw-text-15 text-center font-heading">Technical Skills</h2>
                 </div>
                 <div class="service-three-wrapper">
-                  <!-- 01. Frontend -->
+                  <!-- 01. Frontend Development -->
                   <div
                     class="service-three-single"
                     data-aos="fade-right"
@@ -719,7 +746,7 @@
                             <img
                               class="tw-transition-3"
                               src="assets/images/icons/service-three-arrow.svg"
-                              alt="arrow"
+                              alt=""
                           /></span>
                         </div>
                         <div>
@@ -727,7 +754,7 @@
                             <h2
                               class="service-three-title tw-text-15 text-white tw-mb-4"
                             >
-                              <a href="#expertise">Frontend Engineering</a>
+                              <a href="#expertise">Frontend Development</a>
                             </h2>
                           </div>
                           <div class="portfolio-list portfolio-two-list">
@@ -736,16 +763,16 @@
                                 <span class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 border border-neutral-700 tw-px-3 tw-py-1 tw-rounded-md">React.js</span>
                               </li>
                               <li>
-                                <span class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 border border-neutral-700 tw-px-3 tw-py-1 tw-rounded-md">Next.js</span>
+                                <span class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 border border-neutral-700 tw-px-3 tw-py-1 tw-rounded-md">Vite</span>
                               </li>
                               <li>
-                                <span class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 border border-neutral-700 tw-px-3 tw-py-1 tw-rounded-md">TypeScript</span>
+                                <span class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 border border-neutral-700 tw-px-3 tw-py-1 tw-rounded-md">JavaScript</span>
                               </li>
                               <li>
-                                <span class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 border border-neutral-700 tw-px-3 tw-py-1 tw-rounded-md">JavaScript (ES6+)</span>
+                                <span class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 border border-neutral-700 tw-px-3 tw-py-1 tw-rounded-md">HTML5</span>
                               </li>
                               <li>
-                                <span class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 border border-neutral-700 tw-px-3 tw-py-1 tw-rounded-md">HTML5 & CSS3</span>
+                                <span class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 border border-neutral-700 tw-px-3 tw-py-1 tw-rounded-md">CSS3</span>
                               </li>
                               <li>
                                 <span class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 border border-neutral-700 tw-px-3 tw-py-1 tw-rounded-md">Tailwind CSS</span>
@@ -756,14 +783,18 @@
                       </div>
                       <div class="service-three-thumb">
                         <img
-                          src="assets/images/thumbs/service-three-thumb1.png"
-                          alt="Frontend"
+                          src="assets/images/personal/skills/frontend.png"
+                          alt="React component code next to a responsive project grid preview"
+                          width="552"
+                          height="257"
+                          loading="lazy"
+                          decoding="async"
                         />
                       </div>
                     </div>
                   </div>
 
-                  <!-- 02. Backend -->
+                  <!-- 02. Backend &amp; Databases -->
                   <div
                     class="service-three-single ms-auto"
                     data-aos="fade-left"
@@ -781,7 +812,7 @@
                             <img
                               class="tw-transition-3"
                               src="assets/images/icons/service-three-arrow.svg"
-                              alt="arrow"
+                              alt=""
                           /></span>
                         </div>
                         <div>
@@ -789,7 +820,7 @@
                             <h2
                               class="service-three-title tw-text-15 text-white tw-mb-4"
                             >
-                              <a href="#expertise">Backend & Databases</a>
+                              <a href="#expertise">Backend &amp; Databases</a>
                             </h2>
                           </div>
                           <div class="portfolio-list portfolio-two-list">
@@ -804,10 +835,13 @@
                                 <span class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 border border-neutral-700 tw-px-3 tw-py-1 tw-rounded-md">REST APIs</span>
                               </li>
                               <li>
-                                <span class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 border border-neutral-700 tw-px-3 tw-py-1 tw-rounded-md">Supabase</span>
+                                <span class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 border border-neutral-700 tw-px-3 tw-py-1 tw-rounded-md">MongoDB</span>
                               </li>
                               <li>
-                                <span class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 border border-neutral-700 tw-px-3 tw-py-1 tw-rounded-md">PostgreSQL</span>
+                                <span class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 border border-neutral-700 tw-px-3 tw-py-1 tw-rounded-md">SQL</span>
+                              </li>
+                              <li>
+                                <span class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 border border-neutral-700 tw-px-3 tw-py-1 tw-rounded-md">PHP</span>
                               </li>
                             </ul>
                           </div>
@@ -815,14 +849,18 @@
                       </div>
                       <div class="service-three-thumb">
                         <img
-                          src="assets/images/thumbs/service-three-thumb2.png"
-                          alt="Backend"
+                          src="assets/images/personal/skills/backend.png"
+                          alt="REST API request, JSON response, and database record"
+                          width="552"
+                          height="257"
+                          loading="lazy"
+                          decoding="async"
                         />
                       </div>
                     </div>
                   </div>
 
-                  <!-- 03. AI & Automation -->
+                  <!-- 03. Generative AI -->
                   <div
                     class="service-three-single"
                     data-aos="fade-right"
@@ -840,7 +878,7 @@
                             <img
                               class="tw-transition-3"
                               src="assets/images/icons/service-three-arrow.svg"
-                              alt="arrow"
+                              alt=""
                           /></span>
                         </div>
                         <div>
@@ -848,25 +886,25 @@
                             <h2
                               class="service-three-title tw-text-15 text-white tw-mb-4"
                             >
-                              <a href="#expertise">AI & Automation Solutions</a>
+                              <a href="#expertise">Generative AI</a>
                             </h2>
                           </div>
                           <div class="portfolio-list portfolio-two-list">
                             <ul class="d-flex tw-gap-205 flex-wrap">
                               <li>
-                                <span class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 border border-neutral-700 tw-px-3 tw-py-1 tw-rounded-md">OpenAI Integration</span>
+                                <span class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 border border-neutral-700 tw-px-3 tw-py-1 tw-rounded-md">Generative AI Fundamentals</span>
+                              </li>
+                              <li>
+                                <span class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 border border-neutral-700 tw-px-3 tw-py-1 tw-rounded-md">OpenAI API</span>
                               </li>
                               <li>
                                 <span class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 border border-neutral-700 tw-px-3 tw-py-1 tw-rounded-md">AI Chatbots</span>
                               </li>
                               <li>
-                                <span class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 border border-neutral-700 tw-px-3 tw-py-1 tw-rounded-md">WhatsApp Automation</span>
+                                <span class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 border border-neutral-700 tw-px-3 tw-py-1 tw-rounded-md">Conversational AI</span>
                               </li>
                               <li>
-                                <span class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 border border-neutral-700 tw-px-3 tw-py-1 tw-rounded-md">AI Agents</span>
-                              </li>
-                              <li>
-                                <span class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 border border-neutral-700 tw-px-3 tw-py-1 tw-rounded-md">AI Workflows & CRM</span>
+                                <span class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 border border-neutral-700 tw-px-3 tw-py-1 tw-rounded-md">AI Agent Fundamentals</span>
                               </li>
                             </ul>
                           </div>
@@ -874,14 +912,18 @@
                       </div>
                       <div class="service-three-thumb">
                         <img
-                          src="assets/images/thumbs/service-three-thumb3.png"
-                          alt="AI Automation"
+                          src="assets/images/personal/skills/generative-ai.png"
+                          alt="Example prompt and assistant response in a chat preview"
+                          width="552"
+                          height="257"
+                          loading="lazy"
+                          decoding="async"
                         />
                       </div>
                     </div>
                   </div>
 
-                  <!-- 04. Modern Digital Engineering -->
+                  <!-- 04. DSA with Java -->
                   <div
                     class="service-three-single ms-auto"
                     data-aos="fade-left"
@@ -899,7 +941,7 @@
                             <img
                               class="tw-transition-3"
                               src="assets/images/icons/service-three-arrow.svg"
-                              alt="arrow"
+                              alt=""
                           /></span>
                         </div>
                         <div>
@@ -907,25 +949,28 @@
                             <h2
                               class="service-three-title tw-text-15 text-white tw-mb-4"
                             >
-                              <a href="#expertise">Product Capabilities & Platforms</a>
+                              <a href="#expertise">DSA with Java</a>
                             </h2>
                           </div>
                           <div class="portfolio-list portfolio-two-list">
                             <ul class="d-flex tw-gap-205 flex-wrap">
                               <li>
-                                <span class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 border border-neutral-700 tw-px-3 tw-py-1 tw-rounded-md">Responsive UI/UX</span>
+                                <span class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 border border-neutral-700 tw-px-3 tw-py-1 tw-rounded-md">Java</span>
                               </li>
                               <li>
-                                <span class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 border border-neutral-700 tw-px-3 tw-py-1 tw-rounded-md">SEO & Performance</span>
+                                <span class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 border border-neutral-700 tw-px-3 tw-py-1 tw-rounded-md">Data Structures &amp; Algorithms</span>
                               </li>
                               <li>
-                                <span class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 border border-neutral-700 tw-px-3 tw-py-1 tw-rounded-md">Authentication Systems</span>
+                                <span class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 border border-neutral-700 tw-px-3 tw-py-1 tw-rounded-md">Problem Solving</span>
                               </li>
                               <li>
-                                <span class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 border border-neutral-700 tw-px-3 tw-py-1 tw-rounded-md">Dashboard Development</span>
+                                <span class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 border border-neutral-700 tw-px-3 tw-py-1 tw-rounded-md">Python</span>
                               </li>
                               <li>
-                                <span class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 border border-neutral-700 tw-px-3 tw-py-1 tw-rounded-md">WordPress & Shopify</span>
+                                <span class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 border border-neutral-700 tw-px-3 tw-py-1 tw-rounded-md">C</span>
+                              </li>
+                              <li>
+                                <span class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 border border-neutral-700 tw-px-3 tw-py-1 tw-rounded-md">C++</span>
                               </li>
                             </ul>
                           </div>
@@ -933,12 +978,88 @@
                       </div>
                       <div class="service-three-thumb">
                         <img
-                          src="assets/images/thumbs/service-three-thumb4.png"
-                          alt="Platforms"
+                          src="assets/images/personal/skills/dsa-java.png"
+                          alt="Java binary search code and a trace through a sorted array"
+                          width="552"
+                          height="257"
+                          loading="lazy"
+                          decoding="async"
+                        />
+                      </div>
+                    </div>
+                  </div><!-- 05. DevOps &amp; Tools -->
+                  <div
+                    class="service-three-single"
+                    data-aos="fade-right"
+                    data-aos-duration="2000"
+                    data-aos-delay="200"
+                  >
+                    <div
+                      class="service-three-item d-flex justify-content-between align-items-center"
+                    >
+                      <div class="service-three-content d-flex tw-gap-14">
+                        <div>
+                          <span
+                            class="service-three-number text-white tw-text-xl d-inline-flex align-items-center tw-gap-3 lh-1 tw-mt-5 tw-transition-3"
+                            >05
+                            <img
+                              class="tw-transition-3"
+                              src="assets/images/icons/service-three-arrow.svg"
+                              alt=""
+                          /></span>
+                        </div>
+                        <div>
+                          <div>
+                            <h2
+                              class="service-three-title tw-text-15 text-white tw-mb-4"
+                            >
+                              <a href="#expertise">DevOps &amp; Tools</a>
+                            </h2>
+                          </div>
+                          <div class="portfolio-list portfolio-two-list">
+                            <ul class="d-flex tw-gap-205 flex-wrap">
+                              <li>
+                                <span class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 border border-neutral-700 tw-px-3 tw-py-1 tw-rounded-md">Docker</span>
+                              </li>
+                              <li>
+                                <span class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 border border-neutral-700 tw-px-3 tw-py-1 tw-rounded-md">GitHub Actions</span>
+                              </li>
+                              <li>
+                                <span class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 border border-neutral-700 tw-px-3 tw-py-1 tw-rounded-md">CI/CD</span>
+                              </li>
+                              <li>
+                                <span class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 border border-neutral-700 tw-px-3 tw-py-1 tw-rounded-md">Linux</span>
+                              </li>
+                              <li>
+                                <span class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 border border-neutral-700 tw-px-3 tw-py-1 tw-rounded-md">AWS Fundamentals</span>
+                              </li>
+                              <li>
+                                <span class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 border border-neutral-700 tw-px-3 tw-py-1 tw-rounded-md">Git &amp; GitHub</span>
+                              </li>
+                              <li>
+                                <span class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 border border-neutral-700 tw-px-3 tw-py-1 tw-rounded-md">VS Code</span>
+                              </li>
+                              <li>
+                                <span class="text-uppercase text-white tw-text-sm fw-medium position-relative z-1 border border-neutral-700 tw-px-3 tw-py-1 tw-rounded-md">Postman</span>
+                              </li>
+                            </ul>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="service-three-thumb">
+                        <img
+                          src="assets/images/personal/skills/devops.png"
+                          alt="CI pipeline showing a build, tests, and Docker image packaging"
+                          width="552"
+                          height="257"
+                          loading="lazy"
+                          decoding="async"
                         />
                       </div>
                     </div>
                   </div>
+
+
                 </div>
               </div>
             </div>
@@ -953,8 +1074,8 @@
           <div class="container tw-container-1800-px">
             <div class="row tw-mb-15">
               <div class="col-xl-12 text-center">
-                <h2 class="tw-text-15 text-heading font-heading">Featured Live Projects</h2>
-                <p class="tw-text-xl text-neutral-600">Production-ready applications built for scale, performance, and clean UX</p>
+                <h2 class="tw-text-15 text-heading font-heading">Featured Projects</h2>
+                <p class="tw-text-xl text-neutral-600">Selected web development projects and collaborative work</p>
               </div>
             </div>
             <div class="row">
@@ -962,7 +1083,47 @@
                 <div
                   class="portfolio-three-wrapper d-flex justify-content-between flex-wrap align-items-start position-relative z-1"
                 >
-                  <!-- Project 1: Personal Portfolio -->
+                  <!-- Project 1: AgenticZone -->
+                  <div
+                    class="portfolio-three-item tw-rounded-lg tw-mb-705 portfolio-wrapper"
+                  >
+                    <div
+                      class="portfolio-three-wrap d-flex justify-content-between flex-wrap row-gap-2"
+                    >
+                      <div class="tw-mb-6">
+                        <div>
+                          <h2 class="tw-text-605 fw-medium tw-mb-2">
+                            1. AgenticZone
+                          </h2>
+                          <p class="tw-text-lg text-neutral-600 tw-mb-4">
+                            Contributed to an AI tools discovery platform with categorized listings, search and user-friendly navigation.
+                          </p>
+                        </div>
+                        <div class="portfolio-three-list portfolio-list">
+                          <ul class="d-flex tw-gap-205 flex-wrap">
+                            <li><span class="text-uppercase text-heading tw-text-xs fw-semibold border border-neutral-300 tw-px-2 tw-py-1 tw-rounded">HTML</span></li>
+                            <li><span class="text-uppercase text-heading tw-text-xs fw-semibold border border-neutral-300 tw-px-2 tw-py-1 tw-rounded">CSS</span></li>
+                            <li><span class="text-uppercase text-heading tw-text-xs fw-semibold border border-neutral-300 tw-px-2 tw-py-1 tw-rounded">JavaScript</span></li>
+                            <li><span class="text-uppercase text-heading tw-text-xs fw-semibold border border-neutral-300 tw-px-2 tw-py-1 tw-rounded">PHP</span></li>
+                            <li><span class="text-uppercase text-heading tw-text-xs fw-semibold border border-neutral-300 tw-px-2 tw-py-1 tw-rounded">SQL</span></li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="portfolio-thumb fw-bold mb-0 tw-rounded-lg">
+                      <img
+                        class="d-block w-100 tw-rounded-lg"
+                        src="assets/images/personal/agenticzone.jpg"
+                        width="1280"
+                        height="640"
+                        loading="lazy"
+                        decoding="async"
+                        alt="AgenticZone AI discovery homepage from the project archive"
+                      />
+                    </div>
+                  </div>
+
+                  <!-- Project 2: BlogSphere -->
                   <div
                     class="portfolio-three-item tw-rounded-lg tw-mb-705 portfolio-wrapper"
                   >
@@ -974,20 +1135,19 @@
                           <h2 class="tw-text-605 fw-medium tw-mb-2">
                             <a
                               class="hover-text-main-two-600"
-                              href="https://devendhargopagoni.netlify.app/"
-                              target="_blank"
-                              >1. Personal Portfolio</a
+                              href="https://github.com/hiteshsonawane28/blog-platform-with-comments"
+                              target="_blank" rel="noopener noreferrer"
+                              >2. BlogSphere</a
                             >
                           </h2>
                           <p class="tw-text-lg text-neutral-600 tw-mb-4">
-                            A modern portfolio website showcasing work, skills, and services.
+                            Developed a blog application with commenting functionality.
                           </p>
                         </div>
                         <div class="portfolio-three-list portfolio-list">
                           <ul class="d-flex tw-gap-205 flex-wrap">
-                            <li><span class="text-uppercase text-heading tw-text-xs fw-semibold border border-neutral-300 tw-px-2 tw-py-1 tw-rounded">React</span></li>
-                            <li><span class="text-uppercase text-heading tw-text-xs fw-semibold border border-neutral-300 tw-px-2 tw-py-1 tw-rounded">Next.js</span></li>
-                            <li><span class="text-uppercase text-heading tw-text-xs fw-semibold border border-neutral-300 tw-px-2 tw-py-1 tw-rounded">TypeScript</span></li>
+                            <li><span class="text-uppercase text-heading tw-text-xs fw-semibold border border-neutral-300 tw-px-2 tw-py-1 tw-rounded">Blog Application</span></li>
+                            <li><span class="text-uppercase text-heading tw-text-xs fw-semibold border border-neutral-300 tw-px-2 tw-py-1 tw-rounded">Comments</span></li>
                           </ul>
                         </div>
                       </div>
@@ -995,31 +1155,35 @@
                         <div class="portfolio-three-button">
                           <a
                             class="portfolio-three-btn tw-w-8 tw-h-8 lh-1 d-inline-flex justify-content-center align-items-center text-heading rounded-circle hover-bg-main-two-600 hover-text-white"
-                            href="https://devendhargopagoni.netlify.app/"
-                            target="_blank"
-                            title="Live Demo"
-                            ><i class="ph ph-arrow-up-right"></i
+                            href="https://github.com/hiteshsonawane28/blog-platform-with-comments"
+                            target="_blank" rel="noopener noreferrer"
+                            aria-label="Open the BlogSphere GitHub repository"
+                            ><i class="ph ph-arrow-up-right" aria-hidden="true"></i
                           ></a>
                         </div>
                       </div>
                     </div>
                     <div
                       class="portfolio-thumb not-hide-cursor fw-bold mb-0 tw-rounded-lg"
-                      data-cursor="Live Demo"
+                      data-cursor="GitHub Repository"
                     >
                       <a
                         class="d-block cursor-hide tw-rounded-lg"
-                        href="https://devendhargopagoni.netlify.app/"
-                        target="_blank"
+                        href="https://github.com/hiteshsonawane28/blog-platform-with-comments"
+                        target="_blank" rel="noopener noreferrer"
                         ><img
                           class="w-100 tw-rounded-lg"
-                          src="assets/images/thumbs/portfolio-three-thumb1.jpg"
-                          alt="Personal Portfolio"
+                          src="assets/images/personal/blogsphere.jpg"
+                          width="1280"
+                          height="640"
+                          loading="lazy"
+                          decoding="async"
+                          alt="BlogSphere homepage showing a search box and sample posts"
                       /></a>
                     </div>
                   </div>
 
-                  <!-- Project 2: NoMoreDMS -->
+                  <!-- Project 3: TaskFlow -->
                   <div
                     class="portfolio-three-item tw-rounded-lg tw-mb-705 portfolio-wrapper"
                   >
@@ -1031,51 +1195,58 @@
                           <h2 class="tw-text-605 fw-medium tw-mb-2">
                             <a
                               class="hover-text-main-two-600"
-                              href="https://nomoredms.vercel.app/"
-                              target="_blank"
-                              >2. NoMoreDMS Platform</a
+                              href="https://github.com/hiteshsonawane28/task-management-app"
+                              target="_blank" rel="noopener noreferrer"
+                              >3. TaskFlow</a
                             >
                           </h2>
                           <p class="tw-text-lg text-neutral-600 tw-mb-4">
-                            Platform eliminating unnecessary DMs by giving creators & businesses a single hub to share resources, links, and products.
+                            Built a task management application with frontend and backend integration and task workflows.
                           </p>
                         </div>
                         <div class="portfolio-three-list portfolio-list">
                           <ul class="d-flex tw-gap-205 flex-wrap">
                             <li><span class="text-uppercase text-heading tw-text-xs fw-semibold border border-neutral-300 tw-px-2 tw-py-1 tw-rounded">React</span></li>
-                            <li><span class="text-uppercase text-heading tw-text-xs fw-semibold border border-neutral-300 tw-px-2 tw-py-1 tw-rounded">Next.js</span></li>
                             <li><span class="text-uppercase text-heading tw-text-xs fw-semibold border border-neutral-300 tw-px-2 tw-py-1 tw-rounded">Node.js</span></li>
-                            <li><span class="text-uppercase text-heading tw-text-xs fw-semibold border border-neutral-300 tw-px-2 tw-py-1 tw-rounded">Supabase</span></li>
+                            <li><span class="text-uppercase text-heading tw-text-xs fw-semibold border border-neutral-300 tw-px-2 tw-py-1 tw-rounded">Express.js</span></li>
+                            <li><span class="text-uppercase text-heading tw-text-xs fw-semibold border border-neutral-300 tw-px-2 tw-py-1 tw-rounded">MongoDB</span></li>
+                            <li><span class="text-uppercase text-heading tw-text-xs fw-semibold border border-neutral-300 tw-px-2 tw-py-1 tw-rounded">REST APIs</span></li>
                           </ul>
                         </div>
                       </div>
-                      <div class="portfolio-three-button">
-                        <a
-                          class="portfolio-three-btn tw-w-8 tw-h-8 lh-1 d-inline-flex justify-content-center align-items-center text-heading rounded-circle hover-bg-main-two-600 hover-text-white"
-                          href="https://nomoredms.vercel.app/"
-                          target="_blank"
-                          title="Live Demo"
-                          ><i class="ph ph-arrow-up-right"></i
-                        ></a>
+                      <div>
+                        <div class="portfolio-three-button">
+                          <a
+                            class="portfolio-three-btn tw-w-8 tw-h-8 lh-1 d-inline-flex justify-content-center align-items-center text-heading rounded-circle hover-bg-main-two-600 hover-text-white"
+                            href="https://github.com/hiteshsonawane28/task-management-app"
+                            target="_blank" rel="noopener noreferrer"
+                            aria-label="Open the TaskFlow GitHub repository"
+                            ><i class="ph ph-arrow-up-right" aria-hidden="true"></i
+                          ></a>
+                        </div>
                       </div>
                     </div>
                     <div
                       class="portfolio-thumb not-hide-cursor fw-bold mb-0 tw-rounded-lg"
-                      data-cursor="Live Demo"
+                      data-cursor="GitHub Repository"
                     >
                       <a
                         class="d-block cursor-hide tw-rounded-lg"
-                        href="https://nomoredms.vercel.app/"
-                        target="_blank"
+                        href="https://github.com/hiteshsonawane28/task-management-app"
+                        target="_blank" rel="noopener noreferrer"
                         ><img
                           class="w-100 tw-rounded-lg"
-                          src="assets/images/thumbs/portfolio-three-thumb2.jpg"
-                          alt="NoMoreDMS"
+                          src="assets/images/personal/taskflow.jpg"
+                          width="1280"
+                          height="640"
+                          loading="lazy"
+                          decoding="async"
+                          alt="TaskFlow dashboard showing sample tasks and status filters"
                       /></a>
                     </div>
                   </div>
 
-                  <!-- Project 3: EduCalc -->
+                  <!-- Project 4: Yograj Foods -->
                   <div
                     class="portfolio-three-item tw-rounded-lg tw-mb-705 portfolio-wrapper"
                   >
@@ -1087,264 +1258,214 @@
                           <h2 class="tw-text-605 fw-medium tw-mb-2">
                             <a
                               class="hover-text-main-two-600"
-                              href="https://educalc-expert0509.vercel.app/"
-                              target="_blank"
-                              >3. EduCalc Platform</a
+                              href="https://yograj-foods-website.vercel.app"
+                              target="_blank" rel="noopener noreferrer"
+                              >4. Yograj Foods</a
                             >
                           </h2>
                           <p class="tw-text-lg text-neutral-600 tw-mb-4">
-                            Educational platform helping students access academic tools through a clean, responsive interface.
+                            Developed a responsive business website to showcase food products and provide clear navigation across screen sizes.
                           </p>
                         </div>
                         <div class="portfolio-three-list portfolio-list">
                           <ul class="d-flex tw-gap-205 flex-wrap">
                             <li><span class="text-uppercase text-heading tw-text-xs fw-semibold border border-neutral-300 tw-px-2 tw-py-1 tw-rounded">React</span></li>
-                            <li><span class="text-uppercase text-heading tw-text-xs fw-semibold border border-neutral-300 tw-px-2 tw-py-1 tw-rounded">Next.js</span></li>
-                            <li><span class="text-uppercase text-heading tw-text-xs fw-semibold border border-neutral-300 tw-px-2 tw-py-1 tw-rounded">TypeScript</span></li>
+                            <li><span class="text-uppercase text-heading tw-text-xs fw-semibold border border-neutral-300 tw-px-2 tw-py-1 tw-rounded">Vite</span></li>
+                            <li><span class="text-uppercase text-heading tw-text-xs fw-semibold border border-neutral-300 tw-px-2 tw-py-1 tw-rounded">Tailwind CSS</span></li>
                           </ul>
                         </div>
                       </div>
-                      <div class="portfolio-three-button">
-                        <a
-                          class="portfolio-three-btn tw-w-8 tw-h-8 lh-1 d-inline-flex justify-content-center align-items-center text-heading rounded-circle hover-bg-main-two-600 hover-text-white"
-                          href="https://educalc-expert0509.vercel.app/"
-                          target="_blank"
-                          title="Live Demo"
-                          ><i class="ph ph-arrow-up-right"></i
-                        ></a>
+                      <div>
+                        <div class="portfolio-three-button">
+                          <a
+                            class="portfolio-three-btn tw-w-8 tw-h-8 lh-1 d-inline-flex justify-content-center align-items-center text-heading rounded-circle hover-bg-main-two-600 hover-text-white"
+                            href="https://yograj-foods-website.vercel.app"
+                            target="_blank" rel="noopener noreferrer"
+                            aria-label="Open the Yograj Foods live site"
+                            ><i class="ph ph-arrow-up-right" aria-hidden="true"></i
+                          ></a>
+                        </div>
                       </div>
                     </div>
                     <div
                       class="portfolio-thumb not-hide-cursor fw-bold mb-0 tw-rounded-lg"
-                      data-cursor="Live Demo"
+                      data-cursor="Live Website"
                     >
                       <a
                         class="d-block cursor-hide tw-rounded-lg"
-                        href="https://educalc-expert0509.vercel.app/"
-                        target="_blank"
+                        href="https://yograj-foods-website.vercel.app"
+                        target="_blank" rel="noopener noreferrer"
                         ><img
                           class="w-100 tw-rounded-lg"
-                          src="assets/images/thumbs/portfolio-three-thumb3.jpg"
-                          alt="EduCalc"
+                          src="assets/images/personal/yograj-foods.jpg"
+                          width="1280"
+                          height="640"
+                          loading="lazy"
+                          decoding="async"
+                          alt="Yograj Foods homepage showing its spice products and ordering links"
                       /></a>
                     </div>
                   </div>
 
-                  <!-- Project 4: PostLearn -->
-                  <div
-                    class="portfolio-three-item tw-rounded-lg tw-mb-705 portfolio-wrapper"
-                  >
-                    <div
-                      class="portfolio-three-wrap d-flex justify-content-between flex-wrap row-gap-2"
-                    >
-                      <div class="tw-mb-6">
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="feature-three-area py-120 position-relative z-1 bg-black">
+          <div class="container tw-container-1800-px">
+            <div class="row tw-mb-15">
+              <div class="col-12 text-center">
+                <h2 class="tw-text-15 text-white font-heading">Experience</h2>
+                <p class="tw-text-xl text-neutral-400">Internships &amp; project leadership</p>
+              </div>
+            </div>
+            <div class="row">
+              <div class="col-xl-12">
+                <div class="feature-three-wrapper hover__widget">
+                  <div class="feature-three-single hover__reveal-item current" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+                    <div class="d-flex flex-wrap align-items-start justify-content-between gap-3">
+                      <div class="d-flex align-items-start gap-3 flex-grow-1">
+                        <span class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3">01</span>
                         <div>
-                          <h2 class="tw-text-605 fw-medium tw-mb-2">
-                            <a
-                              class="hover-text-main-two-600"
-                              href="https://postlearn-lake.vercel.app/"
-                              target="_blank"
-                              >4. PostLearn Platform</a
-                            >
-                          </h2>
-                          <p class="tw-text-lg text-neutral-600 tw-mb-4">
-                            Modern learning platform focused on delivering educational content through an intuitive interface.
-                          </p>
-                        </div>
-                        <div class="portfolio-three-list portfolio-list">
-                          <ul class="d-flex tw-gap-205 flex-wrap">
-                            <li><span class="text-uppercase text-heading tw-text-xs fw-semibold border border-neutral-300 tw-px-2 tw-py-1 tw-rounded">React</span></li>
-                            <li><span class="text-uppercase text-heading tw-text-xs fw-semibold border border-neutral-300 tw-px-2 tw-py-1 tw-rounded">Next.js</span></li>
-                          </ul>
+                          <h3 class="tw-text-605 fw-medium text-white tw-mb-2">Thiranex EduTech LLP</h3>
+                          <p class="tw-text-xl text-white tw-mb-2">Full Stack Development Intern</p>
+                          <p class="tw-text-lg text-neutral-400 tw-mb-0" style="max-width: 850px;">Completed full-stack internship projects using React, Vite, Tailwind CSS, Node.js, Express.js and MongoDB. Worked with REST APIs, Git and GitHub.</p>
                         </div>
                       </div>
-                      <div class="portfolio-three-button">
-                        <a
-                          class="portfolio-three-btn tw-w-8 tw-h-8 lh-1 d-inline-flex justify-content-center align-items-center text-heading rounded-circle hover-bg-main-two-600 hover-text-white"
-                          href="https://postlearn-lake.vercel.app/"
-                          target="_blank"
-                          title="Live Demo"
-                          ><i class="ph ph-arrow-up-right"></i
-                        ></a>
-                      </div>
+                      <span class="tw-text-lg text-white">Oct 2026 – Nov 2026</span>
                     </div>
-                    <div
-                      class="portfolio-thumb not-hide-cursor fw-bold mb-0 tw-rounded-lg"
-                      data-cursor="Live Demo"
-                    >
-                      <a
-                        class="d-block cursor-hide tw-rounded-lg"
-                        href="https://postlearn-lake.vercel.app/"
-                        target="_blank"
-                        ><img
-                          class="w-100 tw-rounded-lg"
-                          src="assets/images/thumbs/portfolio-three-thumb4.jpg"
-                          alt="PostLearn"
-                      /></a>
+                    <div class="hover__reveal-bg bg-img" data-background-image="assets/images/thumbs/service-three-thumb3.png" aria-hidden="true"></div>
+                  </div>
+                  <div class="feature-three-single hover__reveal-item" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+                    <div class="d-flex flex-wrap align-items-start justify-content-between gap-3">
+                      <div class="d-flex align-items-start gap-3 flex-grow-1">
+                        <span class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3">02</span>
+                        <div>
+                          <h3 class="tw-text-605 fw-medium text-white tw-mb-2">LazyDeveloper TechEd Pvt. Ltd.</h3>
+                          <p class="tw-text-xl text-white tw-mb-2">Internship Trainee</p>
+                          <p class="tw-text-lg text-neutral-400 tw-mb-0" style="max-width: 850px;">Created Python scripts for deployment tasks and worked with GitHub Actions CI/CD workflows and Docker-based containerization.</p>
+                        </div>
+                      </div>
+                      <span class="tw-text-lg text-white">Mar 2025 – Present</span>
+                    </div>
+                    <div class="hover__reveal-bg bg-img" data-background-image="assets/images/thumbs/service-three-thumb2.png" aria-hidden="true"></div>
+                  </div>
+                  <div class="feature-three-single hover__reveal-item" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+                    <div class="d-flex flex-wrap align-items-start justify-content-between gap-3">
+                      <div class="d-flex align-items-start gap-3 flex-grow-1">
+                        <span class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3">03</span>
+                        <div>
+                          <h3 class="tw-text-605 fw-medium text-white tw-mb-2">AI Project</h3>
+                          <p class="tw-text-xl text-white tw-mb-2">Team Leader</p>
+                          <p class="tw-text-lg text-neutral-400 tw-mb-0" style="max-width: 850px;">Led a four-member team in chatbot development, integrated the OpenAI API and coordinated GitHub version control.</p>
+                        </div>
+                      </div>
+                      <span class="tw-text-lg text-white">Mar 2025</span>
+                    </div>
+                    <div class="hover__reveal-bg bg-img" data-background-image="assets/images/thumbs/service-three-thumb1.png" aria-hidden="true"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Education & Certifications Section -->
+        <section class="about-three-area py-120 position-relative z-1" aria-label="Education and certifications">
+          <div class="container tw-container-1800-px">
+            <div class="row gx-xl-5 gy-5">
+              <div class="col-xl-6" id="education">
+                <div data-aos="fade-up" data-aos-duration="1000">
+                  <h2 class="font-heading text-heading tw-mb-2" style="font-size: clamp(2rem, 4vw, 3.75rem);">Education</h2>
+                  <p class="tw-text-xl text-heading tw-mb-8">Academic journey</p>
+                </div>
+                <div class="border-bottom border-neutral-200">
+                  <div class="feature-three-single border-top border-neutral-200" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100">
+                    <div class="d-flex align-items-start gap-3">
+                      <span class="tw-text-605 fw-medium text-main-two-600 flex-shrink-0" aria-hidden="true">01</span>
+                      <div class="flex-grow-1" style="min-width: 0;">
+                        <h3 class="tw-text-605 fw-medium text-heading tw-mb-2" style="overflow-wrap: anywhere;">B.Tech — Artificial Intelligence &amp; Data Science</h3>
+                        <p class="tw-text-lg text-heading tw-mb-2">Sandip Institute of Technology and Research Centre</p>
+                        <p class="tw-text-lg text-heading fw-medium tw-mb-0">Aug 2023 – Jun 2027 (expected)</p>
+                        <p class="tw-text-lg text-heading tw-mt-2 tw-mb-0">Currently in the 7th semester.</p>
+                      </div>
                     </div>
                   </div>
+                  <div class="feature-three-single border-top border-neutral-200" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100">
+                    <div class="d-flex align-items-start gap-3">
+                      <span class="tw-text-605 fw-medium text-main-two-600 flex-shrink-0" aria-hidden="true">02</span>
+                      <div class="flex-grow-1" style="min-width: 0;">
+                        <h3 class="tw-text-605 fw-medium text-heading tw-mb-2" style="overflow-wrap: anywhere;">Higher Secondary Certificate (HSC)</h3>
+                        <p class="tw-text-lg text-heading tw-mb-2">S.G. Public School &amp; Junior College</p>
+                        <p class="tw-text-lg text-heading fw-medium tw-mb-0">2021 – 2023</p>
 
-                  <!-- Project 5: Maatoori Akshith Portfolio -->
-                  <div
-                    class="portfolio-three-item tw-rounded-lg tw-mb-705 portfolio-wrapper"
-                  >
-                    <div
-                      class="portfolio-three-wrap d-flex justify-content-between flex-wrap row-gap-2"
-                    >
-                      <div class="tw-mb-6">
-                        <div>
-                          <h2 class="tw-text-605 fw-medium tw-mb-2">
-                            <a
-                              class="hover-text-main-two-600"
-                              href="https://maatoori-akshith.netlify.app/"
-                              target="_blank"
-                              >5. Maatoori Akshith Portfolio</a
-                            >
-                          </h2>
-                          <p class="tw-text-lg text-neutral-600 tw-mb-4">
-                            Personal portfolio website built for a client to establish a strong, professional digital presence.
-                          </p>
-                        </div>
-                        <div class="portfolio-three-list portfolio-list">
-                          <ul class="d-flex tw-gap-205 flex-wrap">
-                            <li><span class="text-uppercase text-heading tw-text-xs fw-semibold border border-neutral-300 tw-px-2 tw-py-1 tw-rounded">React</span></li>
-                            <li><span class="text-uppercase text-heading tw-text-xs fw-semibold border border-neutral-300 tw-px-2 tw-py-1 tw-rounded">Next.js</span></li>
-                          </ul>
-                        </div>
                       </div>
-                      <div class="portfolio-three-button">
-                        <a
-                          class="portfolio-three-btn tw-w-8 tw-h-8 lh-1 d-inline-flex justify-content-center align-items-center text-heading rounded-circle hover-bg-main-two-600 hover-text-white"
-                          href="https://maatoori-akshith.netlify.app/"
-                          target="_blank"
-                          title="Live Demo"
-                          ><i class="ph ph-arrow-up-right"></i
-                        ></a>
-                      </div>
-                    </div>
-                    <div
-                      class="portfolio-thumb not-hide-cursor fw-bold mb-0 tw-rounded-lg"
-                      data-cursor="Live Demo"
-                    >
-                      <a
-                        class="d-block cursor-hide tw-rounded-lg"
-                        href="https://maatoori-akshith.netlify.app/"
-                        target="_blank"
-                        ><img
-                          class="w-100 tw-rounded-lg"
-                          src="assets/images/thumbs/portfolio-two-thumb3.jpg"
-                          alt="Maatoori Akshith Portfolio"
-                      /></a>
                     </div>
                   </div>
+                  <div class="feature-three-single border-top border-neutral-200" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100">
+                    <div class="d-flex align-items-start gap-3">
+                      <span class="tw-text-605 fw-medium text-main-two-600 flex-shrink-0" aria-hidden="true">03</span>
+                      <div class="flex-grow-1" style="min-width: 0;">
+                        <h3 class="tw-text-605 fw-medium text-heading tw-mb-2" style="overflow-wrap: anywhere;">Secondary School Certificate (SSC)</h3>
+                        <p class="tw-text-lg text-heading tw-mb-2">S.G. Public School</p>
+                        <p class="tw-text-lg text-heading fw-medium tw-mb-0">2011 – 2021</p>
 
-                  <!-- Project 6: Cozy Cafe Website -->
-                  <div
-                    class="portfolio-three-item tw-rounded-lg tw-mb-705 portfolio-wrapper"
-                  >
-                    <div
-                      class="portfolio-three-wrap d-flex justify-content-between flex-wrap row-gap-2"
-                    >
-                      <div class="tw-mb-6">
-                        <div>
-                          <h2 class="tw-text-605 fw-medium tw-mb-2">
-                            <a
-                              class="hover-text-main-two-600"
-                              href="https://cozy-cafa1.netlify.app/"
-                              target="_blank"
-                              >6. Cozy Cafe Website</a
-                            >
-                          </h2>
-                          <p class="tw-text-lg text-neutral-600 tw-mb-4">
-                            Bespoke cafe website featuring online menus, ambiance galleries, and table reservation flows.
-                          </p>
-                        </div>
-                        <div class="portfolio-three-list portfolio-list">
-                          <ul class="d-flex tw-gap-205 flex-wrap">
-                            <li><span class="text-uppercase text-heading tw-text-xs fw-semibold border border-neutral-300 tw-px-2 tw-py-1 tw-rounded">HTML5</span></li>
-                            <li><span class="text-uppercase text-heading tw-text-xs fw-semibold border border-neutral-300 tw-px-2 tw-py-1 tw-rounded">CSS3</span></li>
-                            <li><span class="text-uppercase text-heading tw-text-xs fw-semibold border border-neutral-300 tw-px-2 tw-py-1 tw-rounded">JavaScript</span></li>
-                          </ul>
-                        </div>
                       </div>
-                      <div class="portfolio-three-button">
-                        <a
-                          class="portfolio-three-btn tw-w-8 tw-h-8 lh-1 d-inline-flex justify-content-center align-items-center text-heading rounded-circle hover-bg-main-two-600 hover-text-white"
-                          href="https://cozy-cafa1.netlify.app/"
-                          target="_blank"
-                          title="Live Demo"
-                          ><i class="ph ph-arrow-up-right"></i
-                        ></a>
-                      </div>
-                    </div>
-                    <div
-                      class="portfolio-thumb not-hide-cursor fw-bold mb-0 tw-rounded-lg"
-                      data-cursor="Live Demo"
-                    >
-                      <a
-                        class="d-block cursor-hide tw-rounded-lg"
-                        href="https://cozy-cafa1.netlify.app/"
-                        target="_blank"
-                        ><img
-                          class="w-100 tw-rounded-lg"
-                          src="assets/images/thumbs/portfolio-two-thumb1.jpg"
-                          alt="Cozy Cafe Website"
-                      /></a>
                     </div>
                   </div>
+                </div>
+              </div>
+              <div class="col-xl-6" id="certifications">
+                <div data-aos="fade-up" data-aos-duration="1000">
+                  <h2 class="font-heading text-heading tw-mb-2" style="font-size: clamp(2rem, 4vw, 3.75rem);">Certifications</h2>
+                  <p class="tw-text-xl text-heading tw-mb-8">Professional learning &amp; credentials</p>
+                </div>
+                <div class="border-bottom border-neutral-200">
+                  <div class="feature-three-single border-top border-neutral-200" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100">
+                    <div class="d-flex align-items-start gap-3">
+                      <span class="tw-text-605 fw-medium text-main-two-600 flex-shrink-0" aria-hidden="true">01</span>
+                      <div class="flex-grow-1" style="min-width: 0;">
+                        <h3 class="tw-text-605 fw-medium text-heading tw-mb-2" style="overflow-wrap: anywhere;">Oracle Fusion AI Agent Studio – Certified Foundations Associate (Rel 1)</h3>
+                        <p class="tw-text-lg text-heading tw-mb-2">Oracle University</p>
+                        <p class="tw-text-lg text-heading fw-medium tw-mb-0">Dec 2025</p>
 
-                  <!-- Project 7: TeamZ -->
-                  <div
-                    class="portfolio-three-item tw-rounded-lg tw-mb-705 portfolio-wrapper"
-                  >
-                    <div
-                      class="portfolio-three-wrap d-flex justify-content-between flex-wrap row-gap-2"
-                    >
-                      <div class="tw-mb-6">
-                        <div>
-                          <h2 class="tw-text-605 fw-medium tw-mb-2">
-                            <a
-                              class="hover-text-main-two-600"
-                              href="https://teamz09.netlify.app/"
-                              target="_blank"
-                              >7. TeamZ Business Website</a
-                            >
-                          </h2>
-                          <p class="tw-text-lg text-neutral-600 tw-mb-4">
-                            Corporate/business website designed to present company services professionally with responsive UI.
-                          </p>
-                        </div>
-                        <div class="portfolio-three-list portfolio-list">
-                          <ul class="d-flex tw-gap-205 flex-wrap">
-                            <li><span class="text-uppercase text-heading tw-text-xs fw-semibold border border-neutral-300 tw-px-2 tw-py-1 tw-rounded">HTML5</span></li>
-                            <li><span class="text-uppercase text-heading tw-text-xs fw-semibold border border-neutral-300 tw-px-2 tw-py-1 tw-rounded">CSS3</span></li>
-                            <li><span class="text-uppercase text-heading tw-text-xs fw-semibold border border-neutral-300 tw-px-2 tw-py-1 tw-rounded">JavaScript</span></li>
-                          </ul>
-                        </div>
-                      </div>
-                      <div class="portfolio-three-button">
-                        <a
-                          class="portfolio-three-btn tw-w-8 tw-h-8 lh-1 d-inline-flex justify-content-center align-items-center text-heading rounded-circle hover-bg-main-two-600 hover-text-white"
-                          href="https://teamz09.netlify.app/"
-                          target="_blank"
-                          title="Live Demo"
-                          ><i class="ph ph-arrow-up-right"></i
-                        ></a>
                       </div>
                     </div>
-                    <div
-                      class="portfolio-thumb not-hide-cursor fw-bold mb-0 tw-rounded-lg"
-                      data-cursor="Live Demo"
-                    >
-                      <a
-                        class="d-block cursor-hide tw-rounded-lg"
-                        href="https://teamz09.netlify.app/"
-                        target="_blank"
-                        ><img
-                          class="w-100 tw-rounded-lg"
-                          src="assets/images/thumbs/portfolio-two-thumb2.jpg"
-                          alt="TeamZ"
-                      /></a>
+                  </div>
+                  <div class="feature-three-single border-top border-neutral-200" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100">
+                    <div class="d-flex align-items-start gap-3">
+                      <span class="tw-text-605 fw-medium text-main-two-600 flex-shrink-0" aria-hidden="true">02</span>
+                      <div class="flex-grow-1" style="min-width: 0;">
+                        <h3 class="tw-text-605 fw-medium text-heading tw-mb-2" style="overflow-wrap: anywhere;">Building Conversational AI Voice &amp; Chat Agent</h3>
+                        <p class="tw-text-lg text-heading tw-mb-2">Udemy</p>
+                        <p class="tw-text-lg text-heading fw-medium tw-mb-0">Mar 2026</p>
+
+                      </div>
+                    </div>
+                  </div>
+                  <div class="feature-three-single border-top border-neutral-200" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100">
+                    <div class="d-flex align-items-start gap-3">
+                      <span class="tw-text-605 fw-medium text-main-two-600 flex-shrink-0" aria-hidden="true">03</span>
+                      <div class="flex-grow-1" style="min-width: 0;">
+                        <h3 class="tw-text-605 fw-medium text-heading tw-mb-2" style="overflow-wrap: anywhere;">Google Play Store Listing Certificate</h3>
+
+                        <p class="tw-text-lg text-heading fw-medium tw-mb-0">Nov 2025</p>
+
+                      </div>
+                    </div>
+                  </div>
+                  <div class="feature-three-single border-top border-neutral-200" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100">
+                    <div class="d-flex align-items-start gap-3">
+                      <span class="tw-text-605 fw-medium text-main-two-600 flex-shrink-0" aria-hidden="true">04</span>
+                      <div class="flex-grow-1" style="min-width: 0;">
+                        <h3 class="tw-text-605 fw-medium text-heading tw-mb-2" style="overflow-wrap: anywhere;">Full Stack Development Internship Certificate</h3>
+                        <p class="tw-text-lg text-heading tw-mb-2">Thiranex EduTech LLP</p>
+                        <p class="tw-text-lg text-heading fw-medium tw-mb-0">Oct – Nov 2026 (internship period)</p>
+                        <p class="tw-text-lg text-heading tw-mt-2 tw-mb-0">Letter of recommendation available.</p>
+                      </div>
                     </div>
                   </div>
                 </div>
@@ -1353,237 +1474,34 @@
           </div>
         </section>
 
-        <!-- What I Build Section -->
-        <div id="what-i-build" class="feature-three-area py-120 position-relative z-1 bg-black">
+        <!-- Resume Section -->
+        <section id="resume" class="about-three-area py-120 position-relative z-1" aria-labelledby="resume-heading">
           <div class="container tw-container-1800-px">
-            <div class="row tw-mb-15">
-              <div class="col-12 text-center">
-                <h2 class="tw-text-15 text-white font-heading">What I Build</h2>
-                <p class="tw-text-xl text-neutral-400">Tailored digital products crafted for businesses, founders, and startups</p>
+            <h2 id="resume-heading" class="font-heading text-heading tw-mb-8" style="font-size: clamp(2rem, 4vw, 3.75rem);" data-aos="fade-up" data-aos-duration="1000">Resume</h2>
+            <div class="row gx-xl-5 gy-4">
+              <div class="col-lg-6" data-aos="fade-up" data-aos-duration="1000">
+                <article class="feature-three-single border-top border-bottom border-neutral-200 h-100">
+                  <h3 class="tw-text-605 fw-medium text-heading tw-mb-2">Technical CV</h3>
+                  <p class="tw-text-lg text-heading tw-mb-4">A one-page CV focused on full-stack development, backend development, and deployment.</p>
+                  <div class="d-flex flex-wrap gap-3">
+                    <a class="bg-black text-white fw-bold tw-py-3 tw-px-4 tw-rounded-md hover-bg-main-two-600 hover-text-white tw-transition-3" href="assets/resume/Hitesh-Sonawane-Technical-CV.pdf" target="_blank" rel="noopener">View Technical CV</a>
+                    <a class="text-heading fw-bold border border-neutral-700 tw-py-3 tw-px-4 tw-rounded-md hover-bg-main-two-600 hover-text-white tw-transition-3" href="assets/resume/Hitesh-Sonawane-Technical-CV.pdf" download>Download Technical CV</a>
+                  </div>
+                </article>
               </div>
-            </div>
-            <div class="row">
-              <div class="col-xl-12">
-                <div class="feature-three-wrapper hover__widget">
-                  <!-- 01 Corporate Websites -->
-                  <div
-                    class="feature-three-single current hover__reveal-item"
-                    data-aos="fade-up"
-                    data-aos-duration="1000"
-                    data-aos-delay="200"
-                  >
-                    <div
-                      class="feature-three-item d-flex justify-content-between align-items-center"
-                    >
-                      <div class="feature-three-left d-flex align-items-center">
-                        <div>
-                          <span
-                            class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block tw-w-20"
-                            >01</span
-                          >
-                        </div>
-                        <div>
-                          <span
-                            class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block tw-w-160-px"
-                            >Corporate</span
-                          >
-                        </div>
-                        <div>
-                          <span
-                            class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block"
-                            >Corporate Websites & Enterprise Solutions</span
-                          >
-                        </div>
-                      </div>
-                      <div>
-                        <span
-                          class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block"
-                          >High Impact</span
-                        >
-                      </div>
-                    </div>
-                    <div
-                      class="hover__reveal-bg bg-img"
-                      data-background-image="assets/images/thumbs/feature-three-thumb1.jpg"
-                    ></div>
+              <div class="col-lg-6" data-aos="fade-up" data-aos-duration="1000">
+                <article class="feature-three-single border-top border-bottom border-neutral-200 h-100">
+                  <h3 class="tw-text-605 fw-medium text-heading tw-mb-2">Detailed CV</h3>
+                  <p class="tw-text-lg text-heading tw-mb-4">A two-page CV with more detail on experience, education, and projects.</p>
+                  <div class="d-flex flex-wrap gap-3">
+                    <a class="bg-black text-white fw-bold tw-py-3 tw-px-4 tw-rounded-md hover-bg-main-two-600 hover-text-white tw-transition-3" href="assets/resume/Hitesh-Sonawane-Detailed-CV.pdf" target="_blank" rel="noopener">View Detailed CV</a>
+                    <a class="text-heading fw-bold border border-neutral-700 tw-py-3 tw-px-4 tw-rounded-md hover-bg-main-two-600 hover-text-white tw-transition-3" href="assets/resume/Hitesh-Sonawane-Detailed-CV.pdf" download>Download Detailed CV</a>
                   </div>
-
-                  <!-- 02 Business Websites -->
-                  <div
-                    class="feature-three-single hover__reveal-item"
-                    data-aos="fade-up"
-                    data-aos-duration="1000"
-                    data-aos-delay="200"
-                  >
-                    <div
-                      class="feature-three-item d-flex justify-content-between align-items-center"
-                    >
-                      <div class="feature-three-left d-flex align-items-center">
-                        <div>
-                          <span
-                            class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block tw-w-20"
-                            >02</span
-                          >
-                        </div>
-                        <div>
-                          <span
-                            class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block tw-w-160-px"
-                            >Business</span
-                          >
-                        </div>
-                        <div>
-                          <span
-                            class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block"
-                            >Business Websites & Service Platforms</span
-                          >
-                        </div>
-                      </div>
-                      <div>
-                        <span
-                          class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block"
-                          >Professional</span
-                        >
-                      </div>
-                    </div>
-                    <div
-                      class="hover__reveal-bg bg-img"
-                      data-background-image="assets/images/thumbs/portfolio-two-thumb1.jpg"
-                    ></div>
-                  </div>
-
-                  <!-- 03 Portfolio Websites -->
-                  <div
-                    class="feature-three-single hover__reveal-item"
-                    data-aos="fade-up"
-                    data-aos-duration="1000"
-                    data-aos-delay="200"
-                  >
-                    <div
-                      class="feature-three-item d-flex justify-content-between align-items-center"
-                    >
-                      <div class="feature-three-left d-flex align-items-center">
-                        <div>
-                          <span
-                            class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block tw-w-20"
-                            >03</span
-                          >
-                        </div>
-                        <div>
-                          <span
-                            class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block tw-w-160-px"
-                            >Portfolio</span
-                          >
-                        </div>
-                        <div>
-                          <span
-                            class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block"
-                            >Portfolio Websites & Client Branding</span
-                          >
-                        </div>
-                      </div>
-                      <div>
-                        <span
-                          class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block"
-                          >Personalized</span
-                        >
-                      </div>
-                    </div>
-                    <div
-                      class="hover__reveal-bg bg-img"
-                      data-background-image="assets/images/thumbs/portfolio-two-thumb2.jpg"
-                    ></div>
-                  </div>
-
-                  <!-- 04 Landing Pages -->
-                  <div
-                    class="feature-three-single hover__reveal-item"
-                    data-aos="fade-up"
-                    data-aos-duration="1000"
-                    data-aos-delay="200"
-                  >
-                    <div
-                      class="feature-three-item d-flex justify-content-between align-items-center"
-                    >
-                      <div class="feature-three-left d-flex align-items-center">
-                        <div>
-                          <span
-                            class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block tw-w-20"
-                            >04</span
-                          >
-                        </div>
-                        <div>
-                          <span
-                            class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block tw-w-160-px"
-                            >Landing Pages</span
-                          >
-                        </div>
-                        <div>
-                          <span
-                            class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block"
-                            >High-Converting Landing Pages & Launch Sites</span
-                          >
-                        </div>
-                      </div>
-                      <div>
-                        <span
-                          class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block"
-                          >Conversion Focused</span
-                        >
-                      </div>
-                    </div>
-                    <div
-                      class="hover__reveal-bg bg-img"
-                      data-background-image="assets/images/thumbs/portfolio-two-thumb3.jpg"
-                    ></div>
-                  </div>
-
-                  <!-- 05 SaaS Applications -->
-                  <div
-                    class="feature-three-single hover__reveal-item"
-                    data-aos="fade-up"
-                    data-aos-duration="1000"
-                    data-aos-delay="200"
-                  >
-                    <div
-                      class="feature-three-item d-flex justify-content-between align-items-center"
-                    >
-                      <div class="feature-three-left d-flex align-items-center">
-                        <div>
-                          <span
-                            class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block tw-w-20"
-                            >05</span
-                          >
-                        </div>
-                        <div>
-                          <span
-                            class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block tw-w-160-px"
-                            >SaaS Apps</span
-                          >
-                        </div>
-                        <div>
-                          <span
-                            class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block"
-                            >Scalable SaaS Platforms & Web Dashboards</span
-                          >
-                        </div>
-                      </div>
-                      <div>
-                        <span
-                          class="feature-three-text tw-text-605 fw-medium text-white tw-transition-3 d-inline-block"
-                          >Full-Stack & AI</span
-                        >
-                      </div>
-                    </div>
-                    <div
-                      class="hover__reveal-bg bg-img"
-                      data-background-image="assets/images/thumbs/portfolio-two-thumb4.jpg"
-                    ></div>
-                  </div>
-                </div>
+                </article>
               </div>
             </div>
           </div>
-        </div>
+        </section>
 
         <!-- Footer / Contact Section -->
         <section
@@ -1598,22 +1516,25 @@
                   data-aos-duration="1000"
                   data-aos-delay="200"
                 >
-                  <span class="text-main-two-600 text-uppercase fw-bold tracking-wider tw-text-sm border border-neutral-800 tw-px-4 tw-py-2 tw-rounded-md">CONNECT ACROSS PLATFORMS</span>
-                  <h2 class="tw-text-15 text-white font-heading tw-mt-4 tw-mb-4">Let's Build Something Great Together</h2>
-                  <p class="tw-text-xl text-neutral-400 tw-mb-10">Explore my work, code repositories, and updates across GitHub, LinkedIn, and Instagram.</p>
-                  
+                  <span class="text-main-two-600 text-uppercase fw-bold tracking-wider tw-text-sm border border-neutral-800 tw-px-4 tw-py-2 tw-rounded-md">CONTACT</span>
+                  <h2 class="tw-text-15 text-white font-heading tw-mt-4 tw-mb-4">Let's Work Together</h2>
+                  <p class="tw-text-xl text-neutral-400 tw-mb-10">Email me about software development roles, internships, or project collaborations.</p>
+
                   <div class="d-flex align-items-center justify-content-center flex-wrap tw-gap-4">
-                    <a class="tw-text-lg text-white bg-neutral-900 border border-neutral-800 tw-px-6 tw-py-4 tw-rounded-lg d-inline-flex align-items-center tw-gap-3 hover-border-main-two-600 hover-bg-main-two-600 tw-transition-3" href="https://github.com/devendharoff" target="_blank">
-                      <i class="ph ph-github-logo tw-text-2xl"></i> <span class="fw-semibold">GitHub</span>
+                    <a class="tw-text-lg text-white bg-neutral-900 border border-neutral-800 tw-px-6 tw-py-4 tw-rounded-lg d-inline-flex align-items-center tw-gap-3 hover-border-main-two-600 hover-bg-main-two-600 tw-transition-3" href="mailto:hiteshsonawane988@gmail.com">
+                      <i class="ph ph-envelope tw-text-2xl" aria-hidden="true"></i> <span class="fw-semibold">Email Me</span>
                     </a>
-                    <a class="tw-text-lg text-white bg-neutral-900 border border-neutral-800 tw-px-6 tw-py-4 tw-rounded-lg d-inline-flex align-items-center tw-gap-3 hover-border-main-two-600 hover-bg-main-two-600 tw-transition-3" href="https://www.linkedin.com/in/devender-goud-033875338/" target="_blank">
-                      <i class="ph ph-linkedin-logo tw-text-2xl"></i> <span class="fw-semibold">LinkedIn</span>
+                    <a class="tw-text-lg text-white bg-neutral-900 border border-neutral-800 tw-px-6 tw-py-4 tw-rounded-lg d-inline-flex align-items-center tw-gap-3 hover-border-main-two-600 hover-bg-main-two-600 tw-transition-3" href="https://github.com/hiteshsonawane28" target="_blank" rel="noopener">
+                      <i class="ph ph-github-logo tw-text-2xl" aria-hidden="true"></i> <span class="fw-semibold">GitHub</span>
                     </a>
-                    <a class="tw-text-lg text-white bg-neutral-900 border border-neutral-800 tw-px-6 tw-py-4 tw-rounded-lg d-inline-flex align-items-center tw-gap-3 hover-border-main-two-600 hover-bg-main-two-600 tw-transition-3" href="https://www.instagram.com/devendharoff/?hl=en" target="_blank">
-                      <i class="ph ph-instagram-logo tw-text-2xl"></i> <span class="fw-semibold">Instagram</span>
+                    <a class="tw-text-lg text-white bg-neutral-900 border border-neutral-800 tw-px-6 tw-py-4 tw-rounded-lg d-inline-flex align-items-center tw-gap-3 hover-border-main-two-600 hover-bg-main-two-600 tw-transition-3" href="https://www.linkedin.com/in/hitesh-sonawane-44a86a2a6/" target="_blank" rel="noopener">
+                      <i class="ph ph-linkedin-logo tw-text-2xl" aria-hidden="true"></i> <span class="fw-semibold">LinkedIn</span>
                     </a>
-                    <a class="tw-text-lg text-white bg-neutral-900 border border-neutral-800 tw-px-6 tw-py-4 tw-rounded-lg d-inline-flex align-items-center tw-gap-3 hover-border-main-two-600 hover-bg-main-two-600 tw-transition-3" href="https://www.instagram.com/connects.ai" target="_blank">
-                      <i class="ph ph-sparkle tw-text-2xl"></i> <span class="fw-semibold">Connects AI</span>
+                    <a class="tw-text-lg text-white bg-neutral-900 border border-neutral-800 tw-px-6 tw-py-4 tw-rounded-lg d-inline-flex align-items-center tw-gap-3 hover-border-main-two-600 hover-bg-main-two-600 tw-transition-3" href="https://medium.com/@hiteshsonawane988" target="_blank" rel="noopener">
+                      <i class="ph ph-medium-logo tw-text-2xl" aria-hidden="true"></i> <span class="fw-semibold">Medium</span>
+                    </a>
+                    <a class="tw-text-lg text-white bg-neutral-900 border border-neutral-800 tw-px-6 tw-py-4 tw-rounded-lg d-inline-flex align-items-center tw-gap-3 hover-border-main-two-600 hover-bg-main-two-600 tw-transition-3" href="https://www.instagram.com/hit.eshh._?avpt=ZjM3bGphc2thNDF5" target="_blank" rel="noopener">
+                      <i class="ph ph-instagram-logo tw-text-2xl" aria-hidden="true"></i> <span class="fw-semibold">Instagram</span>
                     </a>
                   </div>
                 </div>
@@ -1640,13 +1561,22 @@
                           <a class="tw-text-lg text-white" href="#about">About Me</a>
                         </li>
                         <li>
-                          <a class="tw-text-lg text-white" href="#expertise">Expertise</a>
+                          <a class="tw-text-lg text-white" href="#expertise">Skills</a>
                         </li>
                         <li>
                           <a class="tw-text-lg text-white" href="#projects">Projects</a>
                         </li>
                         <li>
-                          <a class="tw-text-lg text-white" href="#what-i-build">What I Build</a>
+                          <a class="tw-text-lg text-white" href="#experience">Experience</a>
+                        </li>
+                        <li>
+                          <a class="tw-text-lg text-white" href="#education">Education</a>
+                        </li>
+                        <li>
+                          <a class="tw-text-lg text-white" href="#certifications">Certifications</a>
+                        </li>
+                        <li>
+                          <a class="tw-text-lg text-white" href="#resume">Resume</a>
                         </li>
                         <li>
                           <a class="tw-text-lg text-white" href="#contact">Contact</a>
@@ -1660,8 +1590,9 @@
                     >
                       <a
                         class="footer-three-back-to-top tw-w-170 tw-h-170 lh-1 d-inline-flex justify-content-center align-items-center bg-main-two-600 text-white tw-text-3xl rounded-circle"
-                        href="#"
-                        ><i class="ph ph-arrow-up"></i
+                        href="#top"
+                        aria-label="Back to top"
+                        ><i class="ph ph-arrow-up" aria-hidden="true"></i
                       ></a>
                     </div>
                     <div
@@ -1671,11 +1602,12 @@
                       data-aos-delay="400"
                     >
                       <h4 class="tw-text-2xl text-white tw-mb-2">
-                        Devender Portfolio
+                        Hitesh Sonawane
                       </h4>
                       <p class="tw-text-lg text-white">
-                        © 2026 Devender. All rights reserved.
+                        © 2026 Hitesh Sonawane. All rights reserved.
                       </p>
+                      <a class="text-neutral-400 text-decoration-underline hover-text-white tw-transition-3" href="https://github.com/devendharoff/devendhar-portfolio-minimal" target="_blank" rel="noopener">Original template by Devender</a>
                     </div>
                   </div>
                 </div>
@@ -1688,7 +1620,7 @@
                 <div class="col-xl-12">
                   <div class="footer-three-bottom text-center">
                     <h5 class="footer-three-bottom-title text-white text-center">
-                      DEVENDER
+                      HITESH
                     </h5>
                   </div>
                 </div>
@@ -1699,7 +1631,7 @@
             <img
               class="position-absolute top-0 start-0 z-n1"
               src="assets/images/shapes/footer-three-bg-shape.png"
-              alt="shape"
+              alt=""
             />
           </div>
         </section>
