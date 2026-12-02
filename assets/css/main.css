@@ -8174,7 +8174,12 @@ body.tw-magic-cursor #magic-cursor {
 
 .banner-three-area {
   background: #f5f5f5;
-  padding-block: 200px 100px;
+  padding-block: 170px 100px;
+}
+@media screen and (max-width: 1399px) {
+  .banner-three-area {
+    padding-block-start: 190px;
+  }
 }
 @media screen and (max-width: 1199px) {
   .banner-three-area {
@@ -8183,7 +8188,7 @@ body.tw-magic-cursor #magic-cursor {
 }
 @media screen and (max-width: 991px) {
   .banner-three-area {
-    padding-block: 200px 100px;
+    padding-block-start: 130px;
   }
 }
 @media screen and (max-width: 767px) {
@@ -8194,6 +8199,7 @@ body.tw-magic-cursor #magic-cursor {
 .banner-three-title {
   font-size: 397px;
   line-height: 83%;
+  margin-block-end: clamp(0.75rem, 1.5vw, 1.75rem);
 }
 @media screen and (max-width: 1799px) {
   .banner-three-title {
@@ -8421,11 +8427,28 @@ body.tw-magic-cursor #magic-cursor {
   border-radius: 50%;
 }
 .banner-three-man {
-  inset-block-end: 27%;
+  width: min(50%, 640px);
+  margin-inline: auto;
+  margin-block-end: 1.5rem;
 }
-@media screen and (max-width: 575px) {
+.banner-three-man img {
+  display: block;
+  width: 100%;
+  /* Trim the transparent space above the portrait. */
+  aspect-ratio: 768 / 612;
+  object-fit: cover;
+  object-position: center bottom;
+}
+@media screen and (min-width: 1200px) {
+  .banner-three-wrapper {
+    display: grid;
+  }
+  .banner-three-man,
+  .banner-three-wrap {
+    grid-area: 2 / 1;
+  }
   .banner-three-man {
-    inset-block-end: 38%;
+    margin-block-end: 5rem;
   }
 }
 
