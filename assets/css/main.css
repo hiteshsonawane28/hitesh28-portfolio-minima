@@ -8471,15 +8471,12 @@ body.tw-magic-cursor #magic-cursor {
     font-size: 2rem;
   }
 }
-.about-three-thumb {
-  max-width: 725px;
-  width: 100%;
+.about-three-profile {
+  max-width: 76rem;
 }
-@media screen and (max-width: 1199px) {
-  .about-three-thumb {
-    max-width: 100%;
-    margin-block-end: 30px;
-  }
+.about-three-thumb {
+  max-width: 27rem;
+  height: auto;
 }
 .about-three-counter .tw-btn-circle {
   width: 412px;
