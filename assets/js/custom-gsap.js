@@ -12,7 +12,6 @@
 08. Image Cliping Effect
 09. Hover Reveal
 10. Tesimonial Two Shape Effect
-11. Portfolio Three Effect
 
 
 ****************************************************/
@@ -621,17 +620,4 @@
     );
   });
 
-  ///////////////////////
-  // 11. Portfolio Three Effect
-  gsap.to(".portfolio-three-shape", {
-    scrollTrigger: {
-      trigger: ".portfolio-three-area",
-      start: "top center-=200",
-      pin: ".portfolio-three-shape",
-      end: "bottom bottom-=200",
-      markers: false,
-      pinSpacing: false,
-      scrub: 1,
-    },
-  });
 })(jQuery);
