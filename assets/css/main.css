@@ -8358,62 +8358,6 @@ body.tw-magic-cursor #magic-cursor {
 .banner-three-line-shape img {
   max-width: inherit;
 }
-.banner-three-carcel-shape {
-  width: 50px;
-  height: 50px;
-  line-height: 1;
-  display: inline-flex;
-  justify-content: center;
-  align-items: center;
-  border: 1px solid rgba(0, 0, 0, 0.15);
-  border-radius: 50%;
-  position: absolute;
-  z-index: 1;
-  inset-block-start: -24px;
-  inset-inline-start: 50%;
-  transform: translateX(-50%);
-  background: #f5f5f5;
-}
-.banner-three-carcel-shape div {
-  width: 36px;
-  height: 36px;
-  background: hsl(var(--white));
-  border-radius: 50%;
-}
-.banner-three-carcel-shape div span {
-  position: absolute;
-  inset-block-start: 50%;
-  inset-inline-start: 50%;
-  transform: translate(-50%, -50%);
-  width: 12px;
-  height: 12px;
-  background: var(--main-two-600);
-  border-radius: 50%;
-}
-.banner-three-carcel-shape div span::before {
-  position: absolute;
-  content: "";
-  left: 50%;
-  top: 50%;
-  width: 70%;
-  height: 70%;
-  background-color: rgba(237, 90, 47, 0.471);
-  animation: borderanimate2 2s linear infinite;
-  z-index: -1;
-  border-radius: 50%;
-}
-.banner-three-carcel-shape div span::after {
-  position: absolute;
-  content: "";
-  left: 50%;
-  top: 50%;
-  width: 90%;
-  height: 90%;
-  transform: scale(1.5);
-  border: 1px solid rgba(237, 90, 47, 0.471);
-  animation: borderanimate2 2s linear infinite;
-  border-radius: 50%;
-}
 .banner-three-man {
   width: min(50%, 640px);
   margin-inline: auto;
