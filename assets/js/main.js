@@ -308,25 +308,41 @@
 
     initRipples();
 
-    // Smooth scroll and offcanvas auto-close on navigation click
-    $(document).on("click", 'a[href^="#"]', function (e) {
-      var href = $(this).attr("href");
-      if (href && href !== "#") {
-        var target = $(href);
-        if (target.length) {
-          e.preventDefault();
-          if (offcanvasMenu.hasClass("opened")) {
-            closeOffcanvas(false);
-            target.attr("tabindex", "-1")[0].focus({ preventScroll: true });
-          }
-          $("html, body").stop().animate(
-            {
-              scrollTop: target.offset().top - 90,
-            },
-            600
-          );
-        }
+    function scrollToSection(target) {
+      const headerHeight = document.querySelector(".header")?.offsetHeight ?? 0;
+      const gap = headerHeight + 16;
+      const smoother = window.ScrollSmoother?.get();
+      if (smoother) {
+        smoother.scrollTo(target.id === "top" ? 0 : target, false, `top ${gap}px`);
+      } else {
+        const top = target.id === "top" ? 0 : window.scrollY + target.getBoundingClientRect().top - gap;
+        window.scrollTo({ top, behavior: "instant" });
       }
+    }
+
+    function restoreSectionFromUrl() {
+      const target = document.getElementById(window.location.hash.slice(1) || "top");
+      if (target) scrollToSection(target);
+    }
+
+    // Resolve the initial fragment after page assets and scroll effects are ready.
+    if (window.location.hash) {
+      if (document.readyState === "complete") restoreSectionFromUrl();
+      else window.addEventListener("load", restoreSectionFromUrl, { once: true });
+    }
+    window.addEventListener("hashchange", restoreSectionFromUrl);
+
+    $(document).on("click", 'a[href^="#"]', function (e) {
+      const hash = this.hash;
+      const target = document.getElementById(hash.slice(1));
+      if (!target || e.isDefaultPrevented() || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+
+      e.preventDefault();
+      closeOffcanvas(false);
+      if (window.location.hash !== hash) history.pushState(null, "", hash);
+      scrollToSection(target);
+      if (!target.hasAttribute("tabindex")) target.setAttribute("tabindex", "-1");
+      target.focus({ preventScroll: true });
     });
   });
 })(jQuery);
